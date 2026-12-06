@@ -1,0 +1,9097 @@
+[
+{
+"command": "file.new",
+"params": {
+"name": "CardVault — Prism Folio · Xiaomi 15"
+}
+},
+{
+"command": "frame.create",
+"as": "wallet",
+"params": {
+"name": "01 — Wallet",
+"width": 393,
+"height": 852,
+"x": 0,
+"y": 0,
+"props": {
+"fill": "#0A0D19"
+}
+}
+},
+{
+"command": "frame.create",
+"as": "detail",
+"params": {
+"name": "02 — Kartu",
+"width": 393,
+"height": 852,
+"x": 430,
+"y": 0,
+"props": {
+"fill": "#0A0D19"
+}
+}
+},
+{
+"command": "frame.create",
+"as": "add",
+"params": {
+"name": "03 — Tambah kartu",
+"width": 393,
+"height": 852,
+"x": 860,
+"y": 0,
+"props": {
+"fill": "#0A0D19"
+}
+}
+},
+{
+"command": "frame.create",
+"as": "nfc",
+"params": {
+"name": "04 — NFC & privasi",
+"width": 393,
+"height": 852,
+"x": 1290,
+"y": 0,
+"props": {
+"fill": "#0A0D19"
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "ellipse",
+"name": "wallet aurora teal",
+"parent": {
+"$ref": "wallet"
+},
+"x": 178,
+"y": 62,
+"width": 258,
+"height": 258,
+"props": {
+"fill": "#123D49",
+"opacity": 0.12
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "ellipse",
+"name": "wallet aurora violet",
+"parent": {
+"$ref": "wallet"
+},
+"x": -130,
+"y": 325,
+"width": 238,
+"height": 238,
+"props": {
+"fill": "#31244D",
+"opacity": 0.12
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "text",
+"name": "wallet status",
+"parent": {
+"$ref": "wallet"
+},
+"x": 24,
+"y": 13,
+"width": 240,
+"height": 20,
+"text": "9:41",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 13,
+"fontWeight": 700,
+"fill": "#F4F5FF"
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "text",
+"name": "wallet status icons",
+"parent": {
+"$ref": "wallet"
+},
+"x": 285,
+"y": 13,
+"width": 84,
+"height": 20,
+"text": "●  ▮▮  ▰",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 11,
+"fontWeight": 700,
+"fill": "#F4F5FF",
+"textAlign": "right"
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "text",
+"name": "wallet brand",
+"parent": {
+"$ref": "wallet"
+},
+"x": 24,
+"y": 56,
+"width": 245,
+"height": 18,
+"text": "CV    CARDVAULT",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 12,
+"fontWeight": 700,
+"letterSpacing": 1.7,
+"fill": "#A7F3E7"
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "text",
+"name": "wallet profile",
+"parent": {
+"$ref": "wallet"
+},
+"x": 320,
+"y": 51,
+"width": 49,
+"height": 34,
+"text": "◉",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 23,
+"fill": "#D7D9ED",
+"textAlign": "right"
+}
+},
+"as": "wallet profile"
+},
+{
+"command": "node.create",
+"params": {
+"type": "text",
+"name": "wallet greeting",
+"parent": {
+"$ref": "wallet"
+},
+"x": 24,
+"y": 91,
+"width": 340,
+"height": 46,
+"text": "Kartu, siap\ndibawa.",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 32,
+"fontWeight": 700,
+"lineHeight": "110%",
+"fill": "#F4F5FF"
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "text",
+"name": "wallet count",
+"parent": {
+"$ref": "wallet"
+},
+"x": 24,
+"y": 197,
+"width": 260,
+"height": 18,
+"text": "DOMPET LOYALITAS     ·     DATA CONTOH",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 11,
+"fontWeight": 700,
+"letterSpacing": 1.2,
+"fill": "#A7A9BE"
+}
+}
+},
+{
+"command": "node.create",
+"as": "wallet hero",
+"params": {
+"type": "rectangle",
+"name": "wallet hero",
+"parent": {
+"$ref": "wallet"
+},
+"x": 24,
+"y": 229,
+"width": 345,
+"height": 216,
+"props": {
+"fills": [
+{
+"type": "linearGradient",
+"stops": [
+"#185A61",
+"#243766",
+"#47376D"
+]
+}
+],
+"cornerRadius": 24
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "ellipse",
+"name": "wallet hero sheen",
+"parent": {
+"$ref": "wallet"
+},
+"x": 250,
+"y": 220,
+"width": 190,
+"height": 190,
+"props": {
+"fill": "#73F5E2",
+"opacity": 0.12
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "ellipse",
+"name": "wallet card seal outer",
+"parent": {
+"$ref": "wallet"
+},
+"x": 300,
+"y": 250,
+"width": 42,
+"height": 42,
+"props": {
+"fill": "#DBFFF6",
+"opacity": 0.86
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "ellipse",
+"name": "wallet card seal inner",
+"parent": {
+"$ref": "wallet"
+},
+"x": 314,
+"y": 250,
+"width": 42,
+"height": 42,
+"props": {
+"fill": "#2F6270",
+"opacity": 0.85
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "text",
+"name": "wallet card label",
+"parent": {
+"$ref": "wallet"
+},
+"x": 44,
+"y": 254,
+"width": 245,
+"height": 17,
+"text": "KARTU KOPI     /     MEMBERSHIP",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 11,
+"fontWeight": 700,
+"letterSpacing": 1.2,
+"fill": "#D8F6F0"
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "text",
+"name": "wallet card name",
+"parent": {
+"$ref": "wallet"
+},
+"x": 44,
+"y": 323,
+"width": 270,
+"height": 37,
+"text": "Kopi Sore",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 27,
+"fontWeight": 700,
+"fill": "#FFFFFF"
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "text",
+"name": "wallet card detail",
+"parent": {
+"$ref": "wallet"
+},
+"x": 44,
+"y": 364,
+"width": 254,
+"height": 20,
+"text": "Kartu loyalitas  ·  Barcode",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 12,
+"fontWeight": 500,
+"fill": "#D7E4F4"
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "rectangle",
+"name": "wallet progress track",
+"parent": {
+"$ref": "wallet"
+},
+"x": 44,
+"y": 408,
+"width": 172,
+"height": 5,
+"props": {
+"fill": "#BAC5E5",
+"opacity": 0.4,
+"cornerRadius": 3
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "rectangle",
+"name": "wallet progress fill",
+"parent": {
+"$ref": "wallet"
+},
+"x": 44,
+"y": 408,
+"width": 108,
+"height": 5,
+"props": {
+"fill": "#9DF5DC",
+"cornerRadius": 3
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "text",
+"name": "wallet progress label",
+"parent": {
+"$ref": "wallet"
+},
+"x": 231,
+"y": 400,
+"width": 114,
+"height": 20,
+"text": "CONTOH  ·  5 / 8",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 11,
+"fontWeight": 600,
+"fill": "#F2F4FF",
+"textAlign": "right"
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "text",
+"name": "wallet list title",
+"parent": {
+"$ref": "wallet"
+},
+"x": 24,
+"y": 470,
+"width": 260,
+"height": 27,
+"text": "Koleksimu",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 20,
+"fontWeight": 700,
+"fill": "#F4F5FF"
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "text",
+"name": "wallet list count",
+"parent": {
+"$ref": "wallet"
+},
+"x": 300,
+"y": 477,
+"width": 69,
+"height": 18,
+"text": "LIHAT 2  →",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 11,
+"fontWeight": 700,
+"letterSpacing": 0.5,
+"fill": "#A7F3E7",
+"textAlign": "right"
+}
+}
+},
+{
+"command": "node.create",
+"as": "wallet row one",
+"params": {
+"type": "rectangle",
+"name": "wallet row one",
+"parent": {
+"$ref": "wallet"
+},
+"x": 24,
+"y": 511,
+"width": 345,
+"height": 68,
+"props": {
+"fill": "#171B2B",
+"cornerRadius": 18,
+"stroke": "#34394F",
+"strokeWeight": 1
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "rectangle",
+"name": "wallet row one tile",
+"parent": {
+"$ref": "wallet"
+},
+"x": 36,
+"y": 522,
+"width": 46,
+"height": 46,
+"props": {
+"fill": "#47345C",
+"cornerRadius": 14
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "text",
+"name": "wallet row one monogram",
+"parent": {
+"$ref": "wallet"
+},
+"x": 36,
+"y": 533,
+"width": 46,
+"height": 24,
+"text": "R",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 19,
+"fontWeight": 700,
+"fill": "#E5D5FF",
+"textAlign": "center"
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "text",
+"name": "wallet row one title",
+"parent": {
+"$ref": "wallet"
+},
+"x": 96,
+"y": 523,
+"width": 210,
+"height": 22,
+"text": "Ruang Buku",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 14,
+"fontWeight": 700,
+"fill": "#F4F5FF"
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "text",
+"name": "wallet row one subtitle",
+"parent": {
+"$ref": "wallet"
+},
+"x": 96,
+"y": 548,
+"width": 224,
+"height": 18,
+"text": "Toko buku  ·  Kode QR",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 11,
+"fill": "#A7A9BE"
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "text",
+"name": "wallet row one arrow",
+"parent": {
+"$ref": "wallet"
+},
+"x": 333,
+"y": 532,
+"width": 22,
+"height": 22,
+"text": "›",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 23,
+"fill": "#B9BDD0",
+"textAlign": "right"
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "rectangle",
+"name": "wallet nfc status card",
+"parent": {
+"$ref": "wallet"
+},
+"x": 24,
+"y": 596,
+"width": 345,
+"height": 54,
+"props": {
+"fill": "#141B29",
+"cornerRadius": 16,
+"stroke": "#30464E",
+"strokeWeight": 1
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "ellipse",
+"name": "wallet nfc dot",
+"parent": {
+"$ref": "wallet"
+},
+"x": 39,
+"y": 615,
+"width": 12,
+"height": 12,
+"props": {
+"fill": "#F2C47A"
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "text",
+"name": "wallet nfc label",
+"parent": {
+"$ref": "wallet"
+},
+"x": 62,
+"y": 608,
+"width": 279,
+"height": 36,
+"text": "NFC  ·  Belum tersedia di aplikasi ini\nKartu barcode & QR tetap bisa digunakan",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 11,
+"fontWeight": 600,
+"lineHeight": "140%",
+"fill": "#E0D6BF"
+}
+}
+},
+{
+"command": "node.create",
+"as": "wallet add button",
+"params": {
+"type": "rectangle",
+"name": "wallet add button",
+"parent": {
+"$ref": "wallet"
+},
+"x": 24,
+"y": 668,
+"width": 345,
+"height": 54,
+"props": {
+"fills": [
+{
+"type": "linearGradient",
+"stops": [
+"#9AF3E0",
+"#84D5E6"
+]
+}
+],
+"cornerRadius": 17
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "text",
+"name": "wallet add button label",
+"parent": {
+"$ref": "wallet"
+},
+"x": 42,
+"y": 684,
+"width": 309,
+"height": 24,
+"text": "＋     Tambah kartu",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 15,
+"fontWeight": 700,
+"fill": "#10232D",
+"textAlign": "center"
+}
+}
+},
+{
+"command": "node.create",
+"as": "wallet glow teal",
+"params": {
+"type": "ellipse",
+"name": "wallet glow teal",
+"parent": {
+"$ref": "wallet"
+},
+"x": 56,
+"y": 704,
+"width": 148,
+"height": 138,
+"props": {
+"fill": "#27D7C4",
+"opacity": 0.34
+}
+}
+},
+{
+"command": "node.create",
+"as": "wallet glow violet",
+"params": {
+"type": "ellipse",
+"name": "wallet glow violet",
+"parent": {
+"$ref": "wallet"
+},
+"x": 230,
+"y": 704,
+"width": 148,
+"height": 138,
+"props": {
+"fill": "#836BFF",
+"opacity": 0.3
+}
+}
+},
+{
+"command": "node.create",
+"as": "wallet glass nav",
+"params": {
+"type": "rectangle",
+"name": "wallet glass nav",
+"parent": {
+"$ref": "wallet"
+},
+"x": 24,
+"y": 750,
+"width": 345,
+"height": 62,
+"props": {
+"fill": "#A6B9D8",
+"opacity": 0.38,
+"cornerRadius": 22,
+"stroke": "#D7E7FF",
+"strokeWeight": 1.2
+}
+}
+},
+{
+"command": "effect.add",
+"params": {
+"ids": [
+{
+"$ref": "wallet glass nav"
+}
+],
+"type": "glass"
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "text",
+"name": "wallet nav active",
+"parent": {
+"$ref": "wallet"
+},
+"x": 43,
+"y": 769,
+"width": 83,
+"height": 22,
+"text": "▰  Kartu",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 12,
+"fontWeight": 700,
+"fill": "#A7F3E7",
+"textAlign": "center"
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "text",
+"name": "wallet nav scan",
+"parent": {
+"$ref": "wallet"
+},
+"x": 149,
+"y": 769,
+"width": 92,
+"height": 22,
+"text": "⌗  Pindai",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 12,
+"fontWeight": 600,
+"fill": "#C3C5D4",
+"textAlign": "center"
+}
+},
+"as": "wallet nav scan"
+},
+{
+"command": "node.create",
+"params": {
+"type": "text",
+"name": "wallet nav privacy",
+"parent": {
+"$ref": "wallet"
+},
+"x": 263,
+"y": 769,
+"width": 88,
+"height": 22,
+"text": "⚙  Lainnya",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 12,
+"fontWeight": 600,
+"fill": "#C3C5D4",
+"textAlign": "center"
+}
+},
+"as": "wallet nav privacy"
+},
+{
+"command": "node.create",
+"params": {
+"type": "rectangle",
+"name": "wallet gesture bar",
+"parent": {
+"$ref": "wallet"
+},
+"x": 144,
+"y": 834,
+"width": 105,
+"height": 4,
+"props": {
+"fill": "#E7E8F0",
+"cornerRadius": 3
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "ellipse",
+"name": "detail aurora",
+"parent": {
+"$ref": "detail"
+},
+"x": 222,
+"y": 131,
+"width": 223,
+"height": 223,
+"props": {
+"fill": "#164D55",
+"opacity": 0.1
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "text",
+"name": "detail status",
+"parent": {
+"$ref": "detail"
+},
+"x": 24,
+"y": 13,
+"width": 240,
+"height": 20,
+"text": "9:41",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 13,
+"fontWeight": 700,
+"fill": "#F4F5FF"
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "text",
+"name": "detail status icons",
+"parent": {
+"$ref": "detail"
+},
+"x": 285,
+"y": 13,
+"width": 84,
+"height": 20,
+"text": "●  ▮▮  ▰",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 11,
+"fontWeight": 700,
+"fill": "#F4F5FF",
+"textAlign": "right"
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "text",
+"name": "detail back",
+"parent": {
+"$ref": "detail"
+},
+"x": 24,
+"y": 55,
+"width": 180,
+"height": 26,
+"text": "‹   Kembali",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 14,
+"fontWeight": 600,
+"fill": "#D8DBEA"
+}
+},
+"as": "detail back"
+},
+{
+"command": "node.create",
+"params": {
+"type": "text",
+"name": "detail eyebrow",
+"parent": {
+"$ref": "detail"
+},
+"x": 24,
+"y": 105,
+"width": 345,
+"height": 17,
+"text": "KARTU LOYALITAS     ·     KOPI SORE",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 11,
+"fontWeight": 700,
+"letterSpacing": 1.2,
+"fill": "#A7F3E7"
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "text",
+"name": "detail title",
+"parent": {
+"$ref": "detail"
+},
+"x": 24,
+"y": 136,
+"width": 345,
+"height": 42,
+"text": "Kopi Sore",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 30,
+"fontWeight": 700,
+"fill": "#F4F5FF"
+}
+}
+},
+{
+"command": "node.create",
+"as": "detail hero card",
+"params": {
+"type": "rectangle",
+"name": "detail hero card",
+"parent": {
+"$ref": "detail"
+},
+"x": 24,
+"y": 197,
+"width": 345,
+"height": 204,
+"props": {
+"fills": [
+{
+"type": "linearGradient",
+"stops": [
+"#185A61",
+"#243766",
+"#47376D"
+]
+}
+],
+"cornerRadius": 24
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "ellipse",
+"name": "detail hero orb",
+"parent": {
+"$ref": "detail"
+},
+"x": 274,
+"y": 193,
+"width": 131,
+"height": 131,
+"props": {
+"fill": "#98F6E7",
+"opacity": 0.14
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "text",
+"name": "detail hero label",
+"parent": {
+"$ref": "detail"
+},
+"x": 46,
+"y": 222,
+"width": 253,
+"height": 19,
+"text": "MEMBERSHIP  /  KARTU LOYALITAS",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 11,
+"fontWeight": 700,
+"letterSpacing": 1,
+"fill": "#D8F6F0"
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "text",
+"name": "detail hero name",
+"parent": {
+"$ref": "detail"
+},
+"x": 46,
+"y": 280,
+"width": 265,
+"height": 37,
+"text": "Kopi Sore",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 25,
+"fontWeight": 700,
+"fill": "#FFFFFF"
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "text",
+"name": "detail hero kind",
+"parent": {
+"$ref": "detail"
+},
+"x": 46,
+"y": 322,
+"width": 252,
+"height": 19,
+"text": "Kode batang  ·  Loyalitas",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 12,
+"fill": "#D7E4F4"
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "rectangle",
+"name": "detail barcode",
+"parent": {
+"$ref": "detail"
+},
+"x": 47,
+"y": 360,
+"width": 276,
+"height": 17,
+"props": {
+"fill": "#F8F8FC",
+"cornerRadius": 3
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "rectangle",
+"name": "detail barcode lines",
+"parent": {
+"$ref": "detail"
+},
+"x": 59,
+"y": 362,
+"width": 250,
+"height": 13,
+"props": {
+"fill": "#697187"
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "text",
+"name": "detail barcode note",
+"parent": {
+"$ref": "detail"
+},
+"x": 47,
+"y": 379,
+"width": 276,
+"height": 18,
+"text": "CONTOH  ·  TIDAK DAPAT DIPINDAI",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 11,
+"fill": "#D7E4F4"
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "text",
+"name": "detail action heading",
+"parent": {
+"$ref": "detail"
+},
+"x": 24,
+"y": 428,
+"width": 345,
+"height": 20,
+"text": "AKSES CEPAT",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 11,
+"fontWeight": 700,
+"letterSpacing": 1.3,
+"fill": "#A7A9BE"
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "rectangle",
+"name": "detail show code action",
+"parent": {
+"$ref": "detail"
+},
+"x": 24,
+"y": 461,
+"width": 345,
+"height": 58,
+"props": {
+"fill": "#171B2B",
+"cornerRadius": 17,
+"stroke": "#34394F",
+"strokeWeight": 1
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "text",
+"name": "detail show code label",
+"parent": {
+"$ref": "detail"
+},
+"x": 43,
+"y": 477,
+"width": 294,
+"height": 25,
+"text": "Tampilkan barcode       ↗",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 14,
+"fontWeight": 700,
+"fill": "#F4F5FF"
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "rectangle",
+"name": "detail edit action",
+"parent": {
+"$ref": "detail"
+},
+"x": 24,
+"y": 530,
+"width": 345,
+"height": 58,
+"props": {
+"fill": "#171B2B",
+"cornerRadius": 17,
+"stroke": "#34394F",
+"strokeWeight": 1
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "text",
+"name": "detail edit label",
+"parent": {
+"$ref": "detail"
+},
+"x": 43,
+"y": 546,
+"width": 294,
+"height": 25,
+"text": "Edit detail kartu       ···",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 14,
+"fontWeight": 700,
+"fill": "#F4F5FF"
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "rectangle",
+"name": "detail private note",
+"parent": {
+"$ref": "detail"
+},
+"x": 24,
+"y": 610,
+"width": 345,
+"height": 72,
+"props": {
+"fill": "#18212A",
+"cornerRadius": 17,
+"stroke": "#344950",
+"strokeWeight": 1
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "text",
+"name": "detail private note text",
+"parent": {
+"$ref": "detail"
+},
+"x": 42,
+"y": 624,
+"width": 308,
+"height": 46,
+"text": "KODE KARTU  ·  Pakai kartu yang kamu miliki atau berizin.\nEmulasi NFC belum tersedia di aplikasi.",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 11,
+"fontWeight": 500,
+"lineHeight": "145%",
+"fill": "#C5DFD9"
+}
+}
+},
+{
+"command": "node.create",
+"as": "detail glow teal",
+"params": {
+"type": "ellipse",
+"name": "detail glow teal",
+"parent": {
+"$ref": "detail"
+},
+"x": 56,
+"y": 704,
+"width": 148,
+"height": 138,
+"props": {
+"fill": "#27D7C4",
+"opacity": 0.34
+}
+}
+},
+{
+"command": "node.create",
+"as": "detail glow violet",
+"params": {
+"type": "ellipse",
+"name": "detail glow violet",
+"parent": {
+"$ref": "detail"
+},
+"x": 230,
+"y": 704,
+"width": 148,
+"height": 138,
+"props": {
+"fill": "#836BFF",
+"opacity": 0.3
+}
+}
+},
+{
+"command": "node.create",
+"as": "detail glass nav",
+"params": {
+"type": "rectangle",
+"name": "detail glass nav",
+"parent": {
+"$ref": "detail"
+},
+"x": 24,
+"y": 750,
+"width": 345,
+"height": 62,
+"props": {
+"fill": "#A6B9D8",
+"opacity": 0.38,
+"cornerRadius": 22,
+"stroke": "#D7E7FF",
+"strokeWeight": 1.2
+}
+}
+},
+{
+"command": "effect.add",
+"params": {
+"ids": [
+{
+"$ref": "detail glass nav"
+}
+],
+"type": "glass"
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "text",
+"name": "detail nav cards",
+"parent": {
+"$ref": "detail"
+},
+"x": 43,
+"y": 769,
+"width": 83,
+"height": 22,
+"text": "▰  Kartu",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 12,
+"fontWeight": 700,
+"fill": "#A7F3E7",
+"textAlign": "center"
+}
+},
+"as": "detail nav cards"
+},
+{
+"command": "node.create",
+"params": {
+"type": "text",
+"name": "detail nav scan",
+"parent": {
+"$ref": "detail"
+},
+"x": 149,
+"y": 769,
+"width": 92,
+"height": 22,
+"text": "⌗  Pindai",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 12,
+"fontWeight": 600,
+"fill": "#C3C5D4",
+"textAlign": "center"
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "text",
+"name": "detail nav privacy",
+"parent": {
+"$ref": "detail"
+},
+"x": 263,
+"y": 769,
+"width": 88,
+"height": 22,
+"text": "⚙  Lainnya",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 12,
+"fontWeight": 600,
+"fill": "#C3C5D4",
+"textAlign": "center"
+}
+},
+"as": "detail nav privacy"
+},
+{
+"command": "node.create",
+"params": {
+"type": "rectangle",
+"name": "detail gesture bar",
+"parent": {
+"$ref": "detail"
+},
+"x": 144,
+"y": 834,
+"width": 105,
+"height": 4,
+"props": {
+"fill": "#E7E8F0",
+"cornerRadius": 3
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "ellipse",
+"name": "add aurora",
+"parent": {
+"$ref": "add"
+},
+"x": -91,
+"y": 198,
+"width": 230,
+"height": 230,
+"props": {
+"fill": "#163D50",
+"opacity": 0.1
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "text",
+"name": "add status",
+"parent": {
+"$ref": "add"
+},
+"x": 24,
+"y": 13,
+"width": 240,
+"height": 20,
+"text": "9:41",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 13,
+"fontWeight": 700,
+"fill": "#F4F5FF"
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "text",
+"name": "add status icons",
+"parent": {
+"$ref": "add"
+},
+"x": 285,
+"y": 13,
+"width": 84,
+"height": 20,
+"text": "●  ▮▮  ▰",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 11,
+"fontWeight": 700,
+"fill": "#F4F5FF",
+"textAlign": "right"
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "text",
+"name": "add back",
+"parent": {
+"$ref": "add"
+},
+"x": 24,
+"y": 55,
+"width": 180,
+"height": 26,
+"text": "‹   Kembali",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 14,
+"fontWeight": 600,
+"fill": "#D8DBEA"
+}
+},
+"as": "add back"
+},
+{
+"command": "node.create",
+"params": {
+"type": "text",
+"name": "add eyebrow",
+"parent": {
+"$ref": "add"
+},
+"x": 24,
+"y": 110,
+"width": 345,
+"height": 18,
+"text": "KOLEKSI PRIBADIMU",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 11,
+"fontWeight": 700,
+"letterSpacing": 1.3,
+"fill": "#A7F3E7"
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "text",
+"name": "add title",
+"parent": {
+"$ref": "add"
+},
+"x": 24,
+"y": 144,
+"width": 345,
+"height": 43,
+"text": "Tambah kartu",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 29,
+"fontWeight": 700,
+"fill": "#F4F5FF"
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "text",
+"name": "add intro",
+"parent": {
+"$ref": "add"
+},
+"x": 24,
+"y": 197,
+"width": 340,
+"height": 43,
+"text": "Simpan kartu loyalitas dan barcode.\nKartu berproteksi belum tentu kompatibel.",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 13,
+"lineHeight": "150%",
+"fill": "#B8BACC"
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "rectangle",
+"name": "add scan card",
+"parent": {
+"$ref": "add"
+},
+"x": 24,
+"y": 274,
+"width": 345,
+"height": 132,
+"props": {
+"fills": [
+{
+"type": "linearGradient",
+"stops": [
+"#174650",
+"#243957"
+]
+}
+],
+"cornerRadius": 22,
+"stroke": "#4B8490",
+"strokeWeight": 1
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "ellipse",
+"name": "add scan icon disc",
+"parent": {
+"$ref": "add"
+},
+"x": 42,
+"y": 298,
+"width": 48,
+"height": 48,
+"props": {
+"fill": "#A2F2E2",
+"opacity": 0.92
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "text",
+"name": "add scan icon",
+"parent": {
+"$ref": "add"
+},
+"x": 42,
+"y": 308,
+"width": 48,
+"height": 27,
+"text": "⌗",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 22,
+"fontWeight": 700,
+"fill": "#163643",
+"textAlign": "center"
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "text",
+"name": "add scan label",
+"parent": {
+"$ref": "add"
+},
+"x": 106,
+"y": 297,
+"width": 236,
+"height": 24,
+"text": "Pindai barcode",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 16,
+"fontWeight": 700,
+"fill": "#FFFFFF"
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "text",
+"name": "add scan helper",
+"parent": {
+"$ref": "add"
+},
+"x": 106,
+"y": 325,
+"width": 232,
+"height": 37,
+"text": "Gunakan kamera untuk membaca\nbarcode atau kode QR.",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 11,
+"lineHeight": "145%",
+"fill": "#D3E5EB"
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "text",
+"name": "add scan arrow",
+"parent": {
+"$ref": "add"
+},
+"x": 316,
+"y": 369,
+"width": 25,
+"height": 23,
+"text": "↗",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 19,
+"fontWeight": 700,
+"fill": "#A7F3E7",
+"textAlign": "right"
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "text",
+"name": "add manual label",
+"parent": {
+"$ref": "add"
+},
+"x": 24,
+"y": 434,
+"width": 345,
+"height": 19,
+"text": "ATAU MASUKKAN DETAIL",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 11,
+"fontWeight": 700,
+"letterSpacing": 1.25,
+"fill": "#A7A9BE"
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "rectangle",
+"name": "add provider field",
+"parent": {
+"$ref": "add"
+},
+"x": 24,
+"y": 469,
+"width": 345,
+"height": 67,
+"props": {
+"fill": "#171B2B",
+"cornerRadius": 16,
+"stroke": "#34394F",
+"strokeWeight": 1
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "text",
+"name": "add provider field label",
+"parent": {
+"$ref": "add"
+},
+"x": 42,
+"y": 480,
+"width": 300,
+"height": 15,
+"text": "NAMA PROVIDER",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 11,
+"fontWeight": 700,
+"letterSpacing": 1,
+"fill": "#A7A9BE"
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "text",
+"name": "add provider field value",
+"parent": {
+"$ref": "add"
+},
+"x": 42,
+"y": 500,
+"width": 300,
+"height": 23,
+"text": "Contoh: Kopi Sore",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 14,
+"fontWeight": 500,
+"fill": "#F0F1F8"
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "rectangle",
+"name": "add number field",
+"parent": {
+"$ref": "add"
+},
+"x": 24,
+"y": 550,
+"width": 345,
+"height": 67,
+"props": {
+"fill": "#171B2B",
+"cornerRadius": 16,
+"stroke": "#34394F",
+"strokeWeight": 1
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "text",
+"name": "add number field label",
+"parent": {
+"$ref": "add"
+},
+"x": 42,
+"y": 561,
+"width": 300,
+"height": 15,
+"text": "NOMOR / KODE KARTU",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 11,
+"fontWeight": 700,
+"letterSpacing": 1,
+"fill": "#A7A9BE"
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "text",
+"name": "add number field value",
+"parent": {
+"$ref": "add"
+},
+"x": 42,
+"y": 581,
+"width": 300,
+"height": 23,
+"text": "Masukkan nomor / kode kartu",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 12,
+"fontWeight": 500,
+"fill": "#F0F1F8"
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "rectangle",
+"name": "add save button",
+"parent": {
+"$ref": "add"
+},
+"x": 24,
+"y": 638,
+"width": 345,
+"height": 55,
+"props": {
+"fills": [
+{
+"type": "linearGradient",
+"stops": [
+"#9AF3E0",
+"#84D5E6"
+]
+}
+],
+"cornerRadius": 17
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "text",
+"name": "add save button label",
+"parent": {
+"$ref": "add"
+},
+"x": 43,
+"y": 654,
+"width": 307,
+"height": 23,
+"text": "Simpan ke dompet",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 14,
+"fontWeight": 700,
+"fill": "#10232D",
+"textAlign": "center"
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "text",
+"name": "add disclaimer",
+"parent": {
+"$ref": "add"
+},
+"x": 30,
+"y": 704,
+"width": 333,
+"height": 32,
+"text": "Hanya simpan kartu yang kamu miliki atau berizin.\nNFC belum didukung aplikasi saat ini.",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 11,
+"lineHeight": "140%",
+"fill": "#A7A9BE",
+"textAlign": "center"
+}
+}
+},
+{
+"command": "node.create",
+"as": "add glow teal",
+"params": {
+"type": "ellipse",
+"name": "add glow teal",
+"parent": {
+"$ref": "add"
+},
+"x": 56,
+"y": 704,
+"width": 148,
+"height": 138,
+"props": {
+"fill": "#27D7C4",
+"opacity": 0.34
+}
+}
+},
+{
+"command": "node.create",
+"as": "add glow violet",
+"params": {
+"type": "ellipse",
+"name": "add glow violet",
+"parent": {
+"$ref": "add"
+},
+"x": 230,
+"y": 704,
+"width": 148,
+"height": 138,
+"props": {
+"fill": "#836BFF",
+"opacity": 0.3
+}
+}
+},
+{
+"command": "node.create",
+"as": "add glass nav",
+"params": {
+"type": "rectangle",
+"name": "add glass nav",
+"parent": {
+"$ref": "add"
+},
+"x": 24,
+"y": 750,
+"width": 345,
+"height": 62,
+"props": {
+"fill": "#A6B9D8",
+"opacity": 0.38,
+"cornerRadius": 22,
+"stroke": "#D7E7FF",
+"strokeWeight": 1.2
+}
+}
+},
+{
+"command": "effect.add",
+"params": {
+"ids": [
+{
+"$ref": "add glass nav"
+}
+],
+"type": "glass"
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "text",
+"name": "add nav cards",
+"parent": {
+"$ref": "add"
+},
+"x": 43,
+"y": 769,
+"width": 83,
+"height": 22,
+"text": "▰  Kartu",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 12,
+"fontWeight": 600,
+"fill": "#C3C5D4",
+"textAlign": "center"
+}
+},
+"as": "add nav cards"
+},
+{
+"command": "node.create",
+"params": {
+"type": "text",
+"name": "add nav scan",
+"parent": {
+"$ref": "add"
+},
+"x": 149,
+"y": 769,
+"width": 92,
+"height": 22,
+"text": "⌗  Pindai",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 12,
+"fontWeight": 700,
+"fill": "#A7F3E7",
+"textAlign": "center"
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "text",
+"name": "add nav privacy",
+"parent": {
+"$ref": "add"
+},
+"x": 263,
+"y": 769,
+"width": 88,
+"height": 22,
+"text": "⚙  Lainnya",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 12,
+"fontWeight": 600,
+"fill": "#C3C5D4",
+"textAlign": "center"
+}
+},
+"as": "add nav privacy"
+},
+{
+"command": "node.create",
+"params": {
+"type": "rectangle",
+"name": "add gesture bar",
+"parent": {
+"$ref": "add"
+},
+"x": 144,
+"y": 834,
+"width": 105,
+"height": 4,
+"props": {
+"fill": "#E7E8F0",
+"cornerRadius": 3
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "ellipse",
+"name": "nfc aurora",
+"parent": {
+"$ref": "nfc"
+},
+"x": 80,
+"y": 170,
+"width": 240,
+"height": 240,
+"props": {
+"fill": "#203458",
+"opacity": 0.1
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "text",
+"name": "nfc status",
+"parent": {
+"$ref": "nfc"
+},
+"x": 24,
+"y": 13,
+"width": 240,
+"height": 20,
+"text": "9:41",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 13,
+"fontWeight": 700,
+"fill": "#F4F5FF"
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "text",
+"name": "nfc status icons",
+"parent": {
+"$ref": "nfc"
+},
+"x": 285,
+"y": 13,
+"width": 84,
+"height": 20,
+"text": "●  ▮▮  ▰",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 11,
+"fontWeight": 700,
+"fill": "#F4F5FF",
+"textAlign": "right"
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "text",
+"name": "nfc back",
+"parent": {
+"$ref": "nfc"
+},
+"x": 24,
+"y": 55,
+"width": 180,
+"height": 26,
+"text": "‹   Kembali",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 14,
+"fontWeight": 600,
+"fill": "#D8DBEA"
+}
+},
+"as": "nfc back"
+},
+{
+"command": "node.create",
+"params": {
+"type": "text",
+"name": "nfc eyebrow",
+"parent": {
+"$ref": "nfc"
+},
+"x": 24,
+"y": 110,
+"width": 345,
+"height": 18,
+"text": "PENGATURAN  /  PRIVASI",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 11,
+"fontWeight": 700,
+"letterSpacing": 1.3,
+"fill": "#A7F3E7"
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "text",
+"name": "nfc title",
+"parent": {
+"$ref": "nfc"
+},
+"x": 24,
+"y": 143,
+"width": 345,
+"height": 39,
+"text": "NFC & privasi",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 28,
+"fontWeight": 700,
+"fill": "#F4F5FF"
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "rectangle",
+"name": "nfc availability card",
+"parent": {
+"$ref": "nfc"
+},
+"x": 24,
+"y": 208,
+"width": 345,
+"height": 121,
+"props": {
+"fill": "#171B2B",
+"cornerRadius": 21,
+"stroke": "#6C5638",
+"strokeWeight": 1
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "ellipse",
+"name": "nfc pending dot",
+"parent": {
+"$ref": "nfc"
+},
+"x": 43,
+"y": 230,
+"width": 12,
+"height": 12,
+"props": {
+"fill": "#F2C47A"
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "text",
+"name": "nfc availability status",
+"parent": {
+"$ref": "nfc"
+},
+"x": 66,
+"y": 224,
+"width": 275,
+"height": 22,
+"text": "Emulasi kartu belum tersedia",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 14,
+"fontWeight": 700,
+"fill": "#FFE6BD"
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "text",
+"name": "nfc availability copy",
+"parent": {
+"$ref": "nfc"
+},
+"x": 43,
+"y": 256,
+"width": 307,
+"height": 54,
+"text": "Aplikasi ini belum mengimplementasikan layanan\nAndroid HCE / APDU. Tidak ada kartu yang sedang\ndiemulasikan oleh CardVault.",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 11,
+"lineHeight": "145%",
+"fill": "#D5D2D1"
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "text",
+"name": "nfc scope title",
+"parent": {
+"$ref": "nfc"
+},
+"x": 24,
+"y": 363,
+"width": 345,
+"height": 19,
+"text": "KONTROL DATA",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 11,
+"fontWeight": 700,
+"letterSpacing": 1.3,
+"fill": "#A7A9BE"
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "rectangle",
+"name": "nfc local storage row",
+"parent": {
+"$ref": "nfc"
+},
+"x": 24,
+"y": 397,
+"width": 345,
+"height": 70,
+"props": {
+"fill": "#171B2B",
+"cornerRadius": 17,
+"stroke": "#34394F",
+"strokeWeight": 1
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "text",
+"name": "nfc local icon",
+"parent": {
+"$ref": "nfc"
+},
+"x": 42,
+"y": 418,
+"width": 31,
+"height": 25,
+"text": "◈",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 19,
+"fill": "#A7F3E7"
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "text",
+"name": "nfc local text",
+"parent": {
+"$ref": "nfc"
+},
+"x": 84,
+"y": 408,
+"width": 257,
+"height": 45,
+"text": "Data dikelola di aplikasi.\nPeriksa cadangan sebelum membagikan file.",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 13,
+"fontWeight": 600,
+"lineHeight": "145%",
+"fill": "#F1F2F8"
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "rectangle",
+"name": "nfc privacy row",
+"parent": {
+"$ref": "nfc"
+},
+"x": 24,
+"y": 480,
+"width": 345,
+"height": 70,
+"props": {
+"fill": "#171B2B",
+"cornerRadius": 17,
+"stroke": "#34394F",
+"strokeWeight": 1
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "text",
+"name": "nfc privacy icon",
+"parent": {
+"$ref": "nfc"
+},
+"x": 42,
+"y": 501,
+"width": 31,
+"height": 25,
+"text": "⌑",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 20,
+"fill": "#D6C1FF"
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "text",
+"name": "nfc privacy text",
+"parent": {
+"$ref": "nfc"
+},
+"x": 84,
+"y": 491,
+"width": 257,
+"height": 45,
+"text": "Kontrol ada padamu\nHapus kartu kapan saja",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 13,
+"fontWeight": 600,
+"lineHeight": "145%",
+"fill": "#F1F2F8"
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "rectangle",
+"name": "nfc compatibility note",
+"parent": {
+"$ref": "nfc"
+},
+"x": 24,
+"y": 574,
+"width": 345,
+"height": 104,
+"props": {
+"fill": "#18212A",
+"cornerRadius": 18,
+"stroke": "#344950",
+"strokeWeight": 1
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "text",
+"name": "nfc compatibility heading",
+"parent": {
+"$ref": "nfc"
+},
+"x": 42,
+"y": 591,
+"width": 303,
+"height": 18,
+"text": "TENTANG KOMPATIBILITAS",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 11,
+"fontWeight": 700,
+"letterSpacing": 1.05,
+"fill": "#A7F3E7"
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "text",
+"name": "nfc compatibility body",
+"parent": {
+"$ref": "nfc"
+},
+"x": 42,
+"y": 618,
+"width": 303,
+"height": 49,
+"text": "HCE hanya bekerja untuk profil dan protokol\nyang didukung pembaca. Kartu akses / transit\nterproteksi mungkin tidak kompatibel.",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 11,
+"lineHeight": "145%",
+"fill": "#D1D5E3"
+}
+}
+},
+{
+"command": "node.create",
+"as": "nfc glow teal",
+"params": {
+"type": "ellipse",
+"name": "nfc glow teal",
+"parent": {
+"$ref": "nfc"
+},
+"x": 56,
+"y": 704,
+"width": 148,
+"height": 138,
+"props": {
+"fill": "#27D7C4",
+"opacity": 0.34
+}
+}
+},
+{
+"command": "node.create",
+"as": "nfc glow violet",
+"params": {
+"type": "ellipse",
+"name": "nfc glow violet",
+"parent": {
+"$ref": "nfc"
+},
+"x": 230,
+"y": 704,
+"width": 148,
+"height": 138,
+"props": {
+"fill": "#836BFF",
+"opacity": 0.3
+}
+}
+},
+{
+"command": "node.create",
+"as": "nfc glass nav",
+"params": {
+"type": "rectangle",
+"name": "nfc glass nav",
+"parent": {
+"$ref": "nfc"
+},
+"x": 24,
+"y": 750,
+"width": 345,
+"height": 62,
+"props": {
+"fill": "#A6B9D8",
+"opacity": 0.38,
+"cornerRadius": 22,
+"stroke": "#D7E7FF",
+"strokeWeight": 1.2
+}
+}
+},
+{
+"command": "effect.add",
+"params": {
+"ids": [
+{
+"$ref": "nfc glass nav"
+}
+],
+"type": "glass"
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "text",
+"name": "nfc nav cards",
+"parent": {
+"$ref": "nfc"
+},
+"x": 43,
+"y": 769,
+"width": 83,
+"height": 22,
+"text": "▰  Kartu",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 12,
+"fontWeight": 600,
+"fill": "#C3C5D4",
+"textAlign": "center"
+}
+},
+"as": "nfc nav cards"
+},
+{
+"command": "node.create",
+"params": {
+"type": "text",
+"name": "nfc nav scan",
+"parent": {
+"$ref": "nfc"
+},
+"x": 149,
+"y": 769,
+"width": 92,
+"height": 22,
+"text": "⌗  Pindai",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 12,
+"fontWeight": 600,
+"fill": "#C3C5D4",
+"textAlign": "center"
+}
+},
+"as": "nfc nav scan"
+},
+{
+"command": "node.create",
+"params": {
+"type": "text",
+"name": "nfc nav privacy",
+"parent": {
+"$ref": "nfc"
+},
+"x": 263,
+"y": 769,
+"width": 88,
+"height": 22,
+"text": "⚙  Lainnya",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 12,
+"fontWeight": 700,
+"fill": "#A7F3E7",
+"textAlign": "center"
+}
+}
+},
+{
+"command": "node.create",
+"params": {
+"type": "rectangle",
+"name": "nfc gesture bar",
+"parent": {
+"$ref": "nfc"
+},
+"x": 144,
+"y": 834,
+"width": 105,
+"height": 4,
+"props": {
+"fill": "#E7E8F0",
+"cornerRadius": 3
+}
+}
+},
+{
+"command": "frame.create",
+"as": "scan",
+"params": {
+"name": "05 — Pindai barcode",
+"width": 393,
+"height": 852,
+"x": 1720,
+"y": 0,
+"props": {
+"fill": "#0A0D19"
+}
+}
+},
+{
+"command": "frame.create",
+"as": "providers",
+"params": {
+"name": "06 — Provider",
+"width": 393,
+"height": 852,
+"x": 2150,
+"y": 0,
+"props": {
+"fill": "#0A0D19"
+}
+}
+},
+{
+"command": "frame.create",
+"as": "backup",
+"params": {
+"name": "07 — Backup & restore",
+"width": 393,
+"height": 852,
+"x": 2580,
+"y": 0,
+"props": {
+"fill": "#0A0D19"
+}
+}
+},
+{
+"command": "node.create",
+"as": "scan time",
+"params": {
+"type": "text",
+"name": "scan time",
+"parent": {
+"$ref": "scan"
+},
+"x": 24,
+"y": 13,
+"width": 345,
+"height": 25,
+"text": "9:41",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 13,
+"fontWeight": 700,
+"fill": "#F4F5FF"
+}
+}
+},
+{
+"command": "node.create",
+"as": "scan icons",
+"params": {
+"type": "text",
+"name": "scan icons",
+"parent": {
+"$ref": "scan"
+},
+"x": 285,
+"y": 13,
+"width": 84,
+"height": 25,
+"text": "●  ▮▮  ▰",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 11,
+"fontWeight": 700,
+"fill": "#F4F5FF"
+}
+}
+},
+{
+"command": "node.create",
+"as": "scan back",
+"params": {
+"type": "text",
+"name": "scan back",
+"parent": {
+"$ref": "scan"
+},
+"x": 24,
+"y": 55,
+"width": 345,
+"height": 25,
+"text": "‹   Kembali",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 14,
+"fontWeight": 600,
+"fill": "#D8DBEA"
+}
+}
+},
+{
+"command": "node.create",
+"as": "scan eyebrow",
+"params": {
+"type": "text",
+"name": "scan eyebrow",
+"parent": {
+"$ref": "scan"
+},
+"x": 24,
+"y": 110,
+"width": 345,
+"height": 25,
+"text": "KAMERA  /  KODE KARTU",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 11,
+"fontWeight": 700,
+"fill": "#A7F3E7"
+}
+}
+},
+{
+"command": "node.create",
+"as": "scan title",
+"params": {
+"type": "text",
+"name": "scan title",
+"parent": {
+"$ref": "scan"
+},
+"x": 24,
+"y": 143,
+"width": 345,
+"height": 25,
+"text": "Pindai barcode",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 28,
+"fontWeight": 700,
+"fill": "#F4F5FF"
+}
+}
+},
+{
+"command": "node.create",
+"as": "scan subtitle",
+"params": {
+"type": "text",
+"name": "scan subtitle",
+"parent": {
+"$ref": "scan"
+},
+"x": 24,
+"y": 190,
+"width": 345,
+"height": 42,
+"text": "Tempatkan kode di dalam bingkai.\nPemindaian akan mengisi nomor kartu.",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 13,
+"fontWeight": 500,
+"fill": "#B8BACC"
+}
+}
+},
+{
+"command": "node.create",
+"as": "scan camera window",
+"params": {
+"type": "rectangle",
+"name": "scan camera window",
+"parent": {
+"$ref": "scan"
+},
+"x": 39,
+"y": 267,
+"width": 315,
+"height": 295,
+"props": {
+"fill": "#101522",
+"cornerRadius": 28,
+"stroke": "#364258",
+"strokeWeight": 1
+}
+}
+},
+{
+"command": "node.create",
+"as": "scan camera symbol",
+"params": {
+"type": "text",
+"name": "scan camera symbol",
+"parent": {
+"$ref": "scan"
+},
+"x": 115,
+"y": 346,
+"width": 163,
+"height": 68,
+"text": "⌗",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 58,
+"fontWeight": 400,
+"fill": "#8BE5D6",
+"textAlign": "center"
+}
+}
+},
+{
+"command": "node.create",
+"as": "scan camera prompt",
+"params": {
+"type": "text",
+"name": "scan camera prompt",
+"parent": {
+"$ref": "scan"
+},
+"x": 54,
+"y": 433,
+"width": 286,
+"height": 27,
+"text": "Arahkan barcode ke area tengah",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 13,
+"fontWeight": 600,
+"fill": "#E1E3EF"
+}
+}
+},
+{
+"command": "node.create",
+"as": "scan camera hint",
+"params": {
+"type": "text",
+"name": "scan camera hint",
+"parent": {
+"$ref": "scan"
+},
+"x": 54,
+"y": 469,
+"width": 286,
+"height": 20,
+"text": "QR CODE  ·  kamera aktif setelah mulai",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 11,
+"fontWeight": 500,
+"fill": "#A7A9BE"
+}
+}
+},
+{
+"command": "node.create",
+"as": "scanready permission note",
+"params": {
+"type": "rectangle",
+"name": "scan permission note",
+"parent": {
+"$ref": "scan"
+},
+"x": 39,
+"y": 585,
+"width": 315,
+"height": 70,
+"props": {
+"fill": "#171B2B",
+"cornerRadius": 16,
+"stroke": "#34394F",
+"strokeWeight": 1
+}
+}
+},
+{
+"command": "node.create",
+"as": "scan permission text",
+"params": {
+"type": "text",
+"name": "scan permission text",
+"parent": {
+"$ref": "scan"
+},
+"x": 57,
+"y": 599,
+"width": 282,
+"height": 43,
+"text": "Kamera hanya aktif saat kamu memindai.\nKamu bisa memasukkan kode secara manual.",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 11,
+"fontWeight": 500,
+"fill": "#D1D5E3"
+}
+}
+},
+{
+"command": "node.create",
+"as": "scan manual button",
+"params": {
+"type": "rectangle",
+"name": "scan manual button",
+"parent": {
+"$ref": "scan"
+},
+"x": 24,
+"y": 682,
+"width": 345,
+"height": 54,
+"props": {
+"fill": "#253043",
+"cornerRadius": 17,
+"stroke": "#526078",
+"strokeWeight": 1
+}
+}
+},
+{
+"command": "node.create",
+"as": "scan manual label",
+"params": {
+"type": "text",
+"name": "scan manual label",
+"parent": {
+"$ref": "scan"
+},
+"x": 42,
+"y": 697,
+"width": 309,
+"height": 24,
+"text": "Masukkan kartu manual",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 14,
+"fontWeight": 700,
+"fill": "#F4F5FF"
+}
+}
+},
+{
+"command": "node.create",
+"as": "scan glow teal",
+"params": {
+"type": "ellipse",
+"name": "scan glow teal",
+"parent": {
+"$ref": "scan"
+},
+"x": 56,
+"y": 704,
+"width": 148,
+"height": 138,
+"props": {
+"fill": "#27D7C4",
+"opacity": 0.34
+}
+}
+},
+{
+"command": "node.create",
+"as": "scan glow violet",
+"params": {
+"type": "ellipse",
+"name": "scan glow violet",
+"parent": {
+"$ref": "scan"
+},
+"x": 230,
+"y": 704,
+"width": 148,
+"height": 138,
+"props": {
+"fill": "#836BFF",
+"opacity": 0.3
+}
+}
+},
+{
+"command": "node.create",
+"as": "scan glass nav",
+"params": {
+"type": "rectangle",
+"name": "scan glass nav",
+"parent": {
+"$ref": "scan"
+},
+"x": 24,
+"y": 750,
+"width": 345,
+"height": 62,
+"props": {
+"fill": "#A6B9D8",
+"cornerRadius": 22,
+"stroke": "#D7E7FF",
+"strokeWeight": 1.2,
+"opacity": 0.38
+}
+}
+},
+{
+"command": "effect.add",
+"params": {
+"ids": [
+{
+"$ref": "scan glass nav"
+}
+],
+"type": "glass"
+}
+},
+{
+"command": "node.create",
+"as": "scan nav cards",
+"params": {
+"type": "text",
+"name": "scan nav cards",
+"parent": {
+"$ref": "scan"
+},
+"x": 43,
+"y": 769,
+"width": 83,
+"height": 22,
+"text": "▰  Kartu",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 12,
+"fontWeight": 600,
+"fill": "#C3C5D4"
+}
+}
+},
+{
+"command": "node.create",
+"as": "scan nav scan",
+"params": {
+"type": "text",
+"name": "scan nav scan",
+"parent": {
+"$ref": "scan"
+},
+"x": 149,
+"y": 769,
+"width": 92,
+"height": 22,
+"text": "⌗  Pindai",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 12,
+"fontWeight": 700,
+"fill": "#A7F3E7"
+}
+}
+},
+{
+"command": "node.create",
+"as": "scan nav privacy",
+"params": {
+"type": "text",
+"name": "scan nav privacy",
+"parent": {
+"$ref": "scan"
+},
+"x": 263,
+"y": 769,
+"width": 88,
+"height": 22,
+"text": "⚙  Lainnya",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 12,
+"fontWeight": 600,
+"fill": "#C3C5D4"
+}
+}
+},
+{
+"command": "node.create",
+"as": "scan gesture bar",
+"params": {
+"type": "rectangle",
+"name": "scan gesture bar",
+"parent": {
+"$ref": "scan"
+},
+"x": 144,
+"y": 834,
+"width": 105,
+"height": 4,
+"props": {
+"fill": "#E7E8F0",
+"cornerRadius": 3,
+"stroke": "#E7E8F0",
+"strokeWeight": 1
+}
+}
+},
+{
+"command": "node.create",
+"as": "providers time",
+"params": {
+"type": "text",
+"name": "providers time",
+"parent": {
+"$ref": "providers"
+},
+"x": 24,
+"y": 13,
+"width": 345,
+"height": 25,
+"text": "9:41",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 13,
+"fontWeight": 700,
+"fill": "#F4F5FF"
+}
+}
+},
+{
+"command": "node.create",
+"as": "providers icons",
+"params": {
+"type": "text",
+"name": "providers icons",
+"parent": {
+"$ref": "providers"
+},
+"x": 285,
+"y": 13,
+"width": 84,
+"height": 25,
+"text": "●  ▮▮  ▰",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 11,
+"fontWeight": 700,
+"fill": "#F4F5FF"
+}
+}
+},
+{
+"command": "node.create",
+"as": "providers back",
+"params": {
+"type": "text",
+"name": "providers back",
+"parent": {
+"$ref": "providers"
+},
+"x": 24,
+"y": 55,
+"width": 345,
+"height": 25,
+"text": "‹   Pengaturan",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 14,
+"fontWeight": 600,
+"fill": "#D8DBEA"
+}
+}
+},
+{
+"command": "node.create",
+"as": "providers eyebrow",
+"params": {
+"type": "text",
+"name": "providers eyebrow",
+"parent": {
+"$ref": "providers"
+},
+"x": 24,
+"y": 110,
+"width": 345,
+"height": 25,
+"text": "KOLEKSI  /  DIREKTORI",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 11,
+"fontWeight": 700,
+"fill": "#A7F3E7"
+}
+}
+},
+{
+"command": "node.create",
+"as": "providers title",
+"params": {
+"type": "text",
+"name": "providers title",
+"parent": {
+"$ref": "providers"
+},
+"x": 24,
+"y": 143,
+"width": 345,
+"height": 25,
+"text": "Provider",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 29,
+"fontWeight": 700,
+"fill": "#F4F5FF"
+}
+}
+},
+{
+"command": "node.create",
+"as": "providers subtitle",
+"params": {
+"type": "text",
+"name": "providers subtitle",
+"parent": {
+"$ref": "providers"
+},
+"x": 24,
+"y": 190,
+"width": 345,
+"height": 25,
+"text": "Kelola nama toko dan format kartu.",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 13,
+"fontWeight": 500,
+"fill": "#B8BACC"
+}
+}
+},
+{
+"command": "node.create",
+"as": "providers add",
+"params": {
+"type": "rectangle",
+"name": "providers add",
+"parent": {
+"$ref": "providers"
+},
+"x": 24,
+"y": 247,
+"width": 345,
+"height": 58,
+"props": {
+"fill": "#203D43",
+"cornerRadius": 17,
+"stroke": "#527A7E",
+"strokeWeight": 1
+}
+}
+},
+{
+"command": "node.create",
+"as": "providers add label",
+"params": {
+"type": "text",
+"name": "providers add label",
+"parent": {
+"$ref": "providers"
+},
+"x": 44,
+"y": 264,
+"width": 303,
+"height": 26,
+"text": "＋    Tambah provider",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 14,
+"fontWeight": 700,
+"fill": "#B9F5E9"
+}
+}
+},
+{
+"command": "node.create",
+"as": "providers section",
+"params": {
+"type": "text",
+"name": "providers section",
+"parent": {
+"$ref": "providers"
+},
+"x": 24,
+"y": 330,
+"width": 345,
+"height": 18,
+"text": "TERSIMPAN  ·  DATA CONTOH",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 11,
+"fontWeight": 700,
+"fill": "#A7A9BE"
+}
+}
+},
+{
+"command": "node.create",
+"as": "providers row 0",
+"params": {
+"type": "rectangle",
+"name": "providers row 0",
+"parent": {
+"$ref": "providers"
+},
+"x": 24,
+"y": 364,
+"width": 345,
+"height": 68,
+"props": {
+"fill": "#171B2B",
+"cornerRadius": 18,
+"stroke": "#34394F",
+"strokeWeight": 1
+}
+}
+},
+{
+"command": "node.create",
+"as": "providers tile 0",
+"params": {
+"type": "rectangle",
+"name": "providers tile 0",
+"parent": {
+"$ref": "providers"
+},
+"x": 38,
+"y": 375,
+"width": 46,
+"height": 46,
+"props": {
+"fill": "#314E52",
+"cornerRadius": 14
+}
+}
+},
+{
+"command": "node.create",
+"as": "providers letter 0",
+"params": {
+"type": "text",
+"name": "providers letter 0",
+"parent": {
+"$ref": "providers"
+},
+"x": 38,
+"y": 384,
+"width": 46,
+"height": 25,
+"text": "K",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 18,
+"fontWeight": 700,
+"fill": "#E5EBFF"
+}
+}
+},
+{
+"command": "node.create",
+"as": "providers name 0",
+"params": {
+"type": "text",
+"name": "providers name 0",
+"parent": {
+"$ref": "providers"
+},
+"x": 97,
+"y": 375,
+"width": 232,
+"height": 23,
+"text": "Kopi Sore",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 14,
+"fontWeight": 700,
+"fill": "#F4F5FF"
+}
+}
+},
+{
+"command": "node.create",
+"as": "providers format 0",
+"params": {
+"type": "text",
+"name": "providers format 0",
+"parent": {
+"$ref": "providers"
+},
+"x": 97,
+"y": 401,
+"width": 232,
+"height": 18,
+"text": "Barcode  ·  Indonesia",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 11,
+"fontWeight": 500,
+"fill": "#B8BACC"
+}
+}
+},
+{
+"command": "node.create",
+"as": "providers more 0",
+"params": {
+"type": "text",
+"name": "providers more 0",
+"parent": {
+"$ref": "providers"
+},
+"x": 325,
+"y": 387,
+"width": 31,
+"height": 24,
+"text": "···",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 19,
+"fontWeight": 600,
+"fill": "#D1D5E3"
+}
+}
+},
+{
+"command": "node.create",
+"as": "providers row 1",
+"params": {
+"type": "rectangle",
+"name": "providers row 1",
+"parent": {
+"$ref": "providers"
+},
+"x": 24,
+"y": 446,
+"width": 345,
+"height": 68,
+"props": {
+"fill": "#171B2B",
+"cornerRadius": 18,
+"stroke": "#34394F",
+"strokeWeight": 1
+}
+}
+},
+{
+"command": "node.create",
+"as": "providers tile 1",
+"params": {
+"type": "rectangle",
+"name": "providers tile 1",
+"parent": {
+"$ref": "providers"
+},
+"x": 38,
+"y": 457,
+"width": 46,
+"height": 46,
+"props": {
+"fill": "#423956",
+"cornerRadius": 14
+}
+}
+},
+{
+"command": "node.create",
+"as": "providers letter 1",
+"params": {
+"type": "text",
+"name": "providers letter 1",
+"parent": {
+"$ref": "providers"
+},
+"x": 38,
+"y": 466,
+"width": 46,
+"height": 25,
+"text": "R",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 18,
+"fontWeight": 700,
+"fill": "#E5EBFF"
+}
+}
+},
+{
+"command": "node.create",
+"as": "providers name 1",
+"params": {
+"type": "text",
+"name": "providers name 1",
+"parent": {
+"$ref": "providers"
+},
+"x": 97,
+"y": 457,
+"width": 232,
+"height": 23,
+"text": "Ruang Buku",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 14,
+"fontWeight": 700,
+"fill": "#F4F5FF"
+}
+}
+},
+{
+"command": "node.create",
+"as": "providers format 1",
+"params": {
+"type": "text",
+"name": "providers format 1",
+"parent": {
+"$ref": "providers"
+},
+"x": 97,
+"y": 483,
+"width": 232,
+"height": 18,
+"text": "QR  ·  Indonesia",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 11,
+"fontWeight": 500,
+"fill": "#B8BACC"
+}
+}
+},
+{
+"command": "node.create",
+"as": "providers more 1",
+"params": {
+"type": "text",
+"name": "providers more 1",
+"parent": {
+"$ref": "providers"
+},
+"x": 325,
+"y": 469,
+"width": 31,
+"height": 24,
+"text": "···",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 19,
+"fontWeight": 600,
+"fill": "#D1D5E3"
+}
+}
+},
+{
+"command": "node.create",
+"as": "providers note",
+"params": {
+"type": "rectangle",
+"name": "providers note",
+"parent": {
+"$ref": "providers"
+},
+"x": 24,
+"y": 550,
+"width": 345,
+"height": 74,
+"props": {
+"fill": "#18212A",
+"cornerRadius": 17,
+"stroke": "#344950",
+"strokeWeight": 1
+}
+}
+},
+{
+"command": "node.create",
+"as": "providers note copy",
+"params": {
+"type": "text",
+"name": "providers note copy",
+"parent": {
+"$ref": "providers"
+},
+"x": 42,
+"y": 567,
+"width": 309,
+"height": 42,
+"text": "Provider hanya mengelompokkan kartu.\nNama di atas adalah data ilustrasi.",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 11,
+"fontWeight": 500,
+"fill": "#D1D5E3"
+}
+}
+},
+{
+"command": "node.create",
+"as": "providers empty future",
+"params": {
+"type": "text",
+"name": "providers empty future",
+"parent": {
+"$ref": "providers"
+},
+"x": 36,
+"y": 650,
+"width": 321,
+"height": 24,
+"text": "Kartu tetap bisa disimpan tanpa provider.",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 12,
+"fontWeight": 500,
+"fill": "#B8BACC"
+}
+}
+},
+{
+"command": "node.create",
+"as": "providers glow teal",
+"params": {
+"type": "ellipse",
+"name": "providers glow teal",
+"parent": {
+"$ref": "providers"
+},
+"x": 56,
+"y": 704,
+"width": 148,
+"height": 138,
+"props": {
+"fill": "#27D7C4",
+"opacity": 0.34
+}
+}
+},
+{
+"command": "node.create",
+"as": "providers glow violet",
+"params": {
+"type": "ellipse",
+"name": "providers glow violet",
+"parent": {
+"$ref": "providers"
+},
+"x": 230,
+"y": 704,
+"width": 148,
+"height": 138,
+"props": {
+"fill": "#836BFF",
+"opacity": 0.3
+}
+}
+},
+{
+"command": "node.create",
+"as": "providers glass nav",
+"params": {
+"type": "rectangle",
+"name": "providers glass nav",
+"parent": {
+"$ref": "providers"
+},
+"x": 24,
+"y": 750,
+"width": 345,
+"height": 62,
+"props": {
+"fill": "#A6B9D8",
+"cornerRadius": 22,
+"stroke": "#D7E7FF",
+"strokeWeight": 1.2,
+"opacity": 0.38
+}
+}
+},
+{
+"command": "effect.add",
+"params": {
+"ids": [
+{
+"$ref": "providers glass nav"
+}
+],
+"type": "glass"
+}
+},
+{
+"command": "node.create",
+"as": "providers nav cards",
+"params": {
+"type": "text",
+"name": "providers nav cards",
+"parent": {
+"$ref": "providers"
+},
+"x": 43,
+"y": 769,
+"width": 83,
+"height": 22,
+"text": "▰  Kartu",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 12,
+"fontWeight": 600,
+"fill": "#C3C5D4"
+}
+}
+},
+{
+"command": "node.create",
+"as": "providers nav scan",
+"params": {
+"type": "text",
+"name": "providers nav scan",
+"parent": {
+"$ref": "providers"
+},
+"x": 149,
+"y": 769,
+"width": 92,
+"height": 22,
+"text": "⌗  Pindai",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 12,
+"fontWeight": 600,
+"fill": "#C3C5D4"
+}
+}
+},
+{
+"command": "node.create",
+"as": "providers nav privacy",
+"params": {
+"type": "text",
+"name": "providers nav privacy",
+"parent": {
+"$ref": "providers"
+},
+"x": 263,
+"y": 769,
+"width": 88,
+"height": 22,
+"text": "⚙  Lainnya",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 12,
+"fontWeight": 700,
+"fill": "#A7F3E7"
+}
+}
+},
+{
+"command": "node.create",
+"as": "providers gesture bar",
+"params": {
+"type": "rectangle",
+"name": "providers gesture bar",
+"parent": {
+"$ref": "providers"
+},
+"x": 144,
+"y": 834,
+"width": 105,
+"height": 4,
+"props": {
+"fill": "#E7E8F0",
+"cornerRadius": 3,
+"stroke": "#E7E8F0",
+"strokeWeight": 1
+}
+}
+},
+{
+"command": "node.create",
+"as": "backup time",
+"params": {
+"type": "text",
+"name": "backup time",
+"parent": {
+"$ref": "backup"
+},
+"x": 24,
+"y": 13,
+"width": 345,
+"height": 26,
+"text": "9:41",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 13,
+"fontWeight": 700,
+"fill": "#F4F5FF"
+}
+}
+},
+{
+"command": "node.create",
+"as": "backup icons",
+"params": {
+"type": "text",
+"name": "backup icons",
+"parent": {
+"$ref": "backup"
+},
+"x": 285,
+"y": 13,
+"width": 84,
+"height": 26,
+"text": "●  ▮▮  ▰",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 11,
+"fontWeight": 700,
+"fill": "#F4F5FF"
+}
+}
+},
+{
+"command": "node.create",
+"as": "backup back",
+"params": {
+"type": "text",
+"name": "backup back",
+"parent": {
+"$ref": "backup"
+},
+"x": 24,
+"y": 55,
+"width": 345,
+"height": 26,
+"text": "‹   Pengaturan",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 14,
+"fontWeight": 600,
+"fill": "#D8DBEA"
+}
+}
+},
+{
+"command": "node.create",
+"as": "backup eyebrow",
+"params": {
+"type": "text",
+"name": "backup eyebrow",
+"parent": {
+"$ref": "backup"
+},
+"x": 24,
+"y": 110,
+"width": 345,
+"height": 26,
+"text": "DATA  /  PORTABILITAS",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 11,
+"fontWeight": 700,
+"fill": "#A7F3E7"
+}
+}
+},
+{
+"command": "node.create",
+"as": "backup title",
+"params": {
+"type": "text",
+"name": "backup title",
+"parent": {
+"$ref": "backup"
+},
+"x": 24,
+"y": 143,
+"width": 345,
+"height": 26,
+"text": "Cadangan & pulihkan",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 26,
+"fontWeight": 700,
+"fill": "#F4F5FF"
+}
+}
+},
+{
+"command": "node.create",
+"as": "backup intro",
+"params": {
+"type": "text",
+"name": "backup intro",
+"parent": {
+"$ref": "backup"
+},
+"x": 24,
+"y": 190,
+"width": 345,
+"height": 42,
+"text": "Ekspor atau pulihkan kartu dan provider\ndalam format JSON.",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 13,
+"fontWeight": 500,
+"fill": "#B8BACC"
+}
+}
+},
+{
+"command": "node.create",
+"as": "backup export card",
+"params": {
+"type": "rectangle",
+"name": "backup export card",
+"parent": {
+"$ref": "backup"
+},
+"x": 24,
+"y": 260,
+"width": 345,
+"height": 144,
+"props": {
+"fill": "#171B2B",
+"cornerRadius": 20,
+"stroke": "#34394F",
+"strokeWeight": 1
+}
+}
+},
+{
+"command": "node.create",
+"as": "backup export eyebrow",
+"params": {
+"type": "text",
+"name": "backup export eyebrow",
+"parent": {
+"$ref": "backup"
+},
+"x": 43,
+"y": 279,
+"width": 302,
+"height": 18,
+"text": "EKSPOR",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 11,
+"fontWeight": 700,
+"fill": "#A7F3E7"
+}
+}
+},
+{
+"command": "node.create",
+"as": "backup export title",
+"params": {
+"type": "text",
+"name": "backup export title",
+"parent": {
+"$ref": "backup"
+},
+"x": 43,
+"y": 305,
+"width": 302,
+"height": 24,
+"text": "Simpan salinan data",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 16,
+"fontWeight": 700,
+"fill": "#F4F5FF"
+}
+}
+},
+{
+"command": "node.create",
+"as": "backup export copy",
+"params": {
+"type": "text",
+"name": "backup export copy",
+"parent": {
+"$ref": "backup"
+},
+"x": 43,
+"y": 337,
+"width": 302,
+"height": 19,
+"text": "Mencakup kartu dan provider dalam JSON.",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 11,
+"fontWeight": 500,
+"fill": "#B8BACC"
+}
+}
+},
+{
+"command": "node.create",
+"as": "backup export button",
+"params": {
+"type": "rectangle",
+"name": "backup export button",
+"parent": {
+"$ref": "backup"
+},
+"x": 43,
+"y": 365,
+"width": 306,
+"height": 29,
+"props": {
+"fill": "#293847",
+"cornerRadius": 12,
+"stroke": "#4A6C73",
+"strokeWeight": 1
+}
+}
+},
+{
+"command": "node.create",
+"as": "backup export label",
+"params": {
+"type": "text",
+"name": "backup export label",
+"parent": {
+"$ref": "backup"
+},
+"x": 53,
+"y": 369,
+"width": 286,
+"height": 22,
+"text": "Buat JSON backup",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 12,
+"fontWeight": 700,
+"fill": "#D8FFF4"
+}
+}
+},
+{
+"command": "node.create",
+"as": "backup restore heading",
+"params": {
+"type": "text",
+"name": "backup restore heading",
+"parent": {
+"$ref": "backup"
+},
+"x": 24,
+"y": 435,
+"width": 345,
+"height": 18,
+"text": "PULIHKAN DATA",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 11,
+"fontWeight": 700,
+"fill": "#A7A9BE"
+}
+}
+},
+{
+"command": "node.create",
+"as": "backup json field",
+"params": {
+"type": "rectangle",
+"name": "backup json field",
+"parent": {
+"$ref": "backup"
+},
+"x": 24,
+"y": 469,
+"width": 345,
+"height": 132,
+"props": {
+"fill": "#111624",
+"cornerRadius": 15,
+"stroke": "#34394F",
+"strokeWeight": 1
+}
+}
+},
+{
+"command": "node.create",
+"as": "backup json placeholder",
+"params": {
+"type": "text",
+"name": "backup json placeholder",
+"parent": {
+"$ref": "backup"
+},
+"x": 42,
+"y": 483,
+"width": 309,
+"height": 28,
+"text": "Tempel JSON backup di sini…",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 12,
+"fontWeight": 500,
+"fill": "#8F94A9"
+}
+}
+},
+{
+"command": "node.create",
+"as": "backup import button",
+"params": {
+"type": "rectangle",
+"name": "backup import button",
+"parent": {
+"$ref": "backup"
+},
+"x": 24,
+"y": 619,
+"width": 345,
+"height": 54,
+"props": {
+"fill": "#8BE4D4",
+"cornerRadius": 17,
+"stroke": "#8BE4D4",
+"strokeWeight": 1
+}
+}
+},
+{
+"command": "node.create",
+"as": "backup import label",
+"params": {
+"type": "text",
+"name": "backup import label",
+"parent": {
+"$ref": "backup"
+},
+"x": 42,
+"y": 635,
+"width": 309,
+"height": 24,
+"text": "Pulihkan dari JSON",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 14,
+"fontWeight": 700,
+"fill": "#10232D"
+}
+}
+},
+{
+"command": "node.create",
+"as": "backup warning",
+"params": {
+"type": "rectangle",
+"name": "backup warning",
+"parent": {
+"$ref": "backup"
+},
+"x": 24,
+"y": 690,
+"width": 345,
+"height": 46,
+"props": {
+"fill": "#302622",
+"cornerRadius": 14,
+"stroke": "#5E4C3C",
+"strokeWeight": 1
+}
+}
+},
+{
+"command": "node.create",
+"as": "backup warning copy",
+"params": {
+"type": "text",
+"name": "backup warning copy",
+"parent": {
+"$ref": "backup"
+},
+"x": 36,
+"y": 702,
+"width": 321,
+"height": 30,
+"text": "Impor menambahkan data. Periksa duplikasi dan sumber file.",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 11,
+"fontWeight": 500,
+"fill": "#EAD6C1"
+}
+}
+},
+{
+"command": "node.create",
+"as": "backup glow teal",
+"params": {
+"type": "ellipse",
+"name": "backup glow teal",
+"parent": {
+"$ref": "backup"
+},
+"x": 56,
+"y": 704,
+"width": 148,
+"height": 138,
+"props": {
+"fill": "#27D7C4",
+"opacity": 0.34
+}
+}
+},
+{
+"command": "node.create",
+"as": "backup glow violet",
+"params": {
+"type": "ellipse",
+"name": "backup glow violet",
+"parent": {
+"$ref": "backup"
+},
+"x": 230,
+"y": 704,
+"width": 148,
+"height": 138,
+"props": {
+"fill": "#836BFF",
+"opacity": 0.3
+}
+}
+},
+{
+"command": "node.create",
+"as": "backup glass nav",
+"params": {
+"type": "rectangle",
+"name": "backup glass nav",
+"parent": {
+"$ref": "backup"
+},
+"x": 24,
+"y": 750,
+"width": 345,
+"height": 62,
+"props": {
+"fill": "#A6B9D8",
+"cornerRadius": 22,
+"stroke": "#D7E7FF",
+"strokeWeight": 1.2,
+"opacity": 0.38
+}
+}
+},
+{
+"command": "effect.add",
+"params": {
+"ids": [
+{
+"$ref": "backup glass nav"
+}
+],
+"type": "glass"
+}
+},
+{
+"command": "node.create",
+"as": "backup nav cards",
+"params": {
+"type": "text",
+"name": "backup nav cards",
+"parent": {
+"$ref": "backup"
+},
+"x": 43,
+"y": 769,
+"width": 83,
+"height": 22,
+"text": "▰  Kartu",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 12,
+"fontWeight": 600,
+"fill": "#C3C5D4"
+}
+}
+},
+{
+"command": "node.create",
+"as": "backup nav scan",
+"params": {
+"type": "text",
+"name": "backup nav scan",
+"parent": {
+"$ref": "backup"
+},
+"x": 149,
+"y": 769,
+"width": 92,
+"height": 22,
+"text": "⌗  Pindai",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 12,
+"fontWeight": 600,
+"fill": "#C3C5D4"
+}
+}
+},
+{
+"command": "node.create",
+"as": "backup nav privacy",
+"params": {
+"type": "text",
+"name": "backup nav privacy",
+"parent": {
+"$ref": "backup"
+},
+"x": 263,
+"y": 769,
+"width": 88,
+"height": 22,
+"text": "⚙  Lainnya",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 12,
+"fontWeight": 700,
+"fill": "#A7F3E7"
+}
+}
+},
+{
+"command": "node.create",
+"as": "backup gesture bar",
+"params": {
+"type": "rectangle",
+"name": "backup gesture bar",
+"parent": {
+"$ref": "backup"
+},
+"x": 144,
+"y": 834,
+"width": 105,
+"height": 4,
+"props": {
+"fill": "#E7E8F0",
+"cornerRadius": 3,
+"stroke": "#E7E8F0",
+"strokeWeight": 1
+}
+}
+},
+{
+"command": "node.create",
+"as": "nfc providers shortcut",
+"params": {
+"type": "rectangle",
+"name": "nfc providers shortcut",
+"parent": {
+"$ref": "nfc"
+},
+"x": 24,
+"y": 692,
+"width": 165,
+"height": 42,
+"props": {
+"fill": "#202636",
+"cornerRadius": 14,
+"stroke": "#454A5E",
+"strokeWeight": 1
+}
+}
+},
+{
+"command": "node.create",
+"as": "nfc providers shortcut text",
+"params": {
+"type": "text",
+"name": "nfc providers shortcut text",
+"parent": {
+"$ref": "nfc"
+},
+"x": 38,
+"y": 702,
+"width": 135,
+"height": 20,
+"text": "Provider",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 12,
+"fontWeight": 600,
+"fill": "#DCE1F1"
+}
+}
+},
+{
+"command": "node.create",
+"as": "nfc backup shortcut",
+"params": {
+"type": "rectangle",
+"name": "nfc backup shortcut",
+"parent": {
+"$ref": "nfc"
+},
+"x": 204,
+"y": 692,
+"width": 165,
+"height": 42,
+"props": {
+"fill": "#202636",
+"cornerRadius": 14,
+"stroke": "#454A5E",
+"strokeWeight": 1
+}
+}
+},
+{
+"command": "node.create",
+"as": "nfc backup shortcut text",
+"params": {
+"type": "text",
+"name": "nfc backup shortcut text",
+"parent": {
+"$ref": "nfc"
+},
+"x": 218,
+"y": 702,
+"width": 135,
+"height": 20,
+"text": "Backup",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 12,
+"fontWeight": 600,
+"fill": "#DCE1F1"
+}
+}
+},
+{
+"command": "frame.create",
+"as": "empty",
+"params": {
+"name": "08 — Dompet kosong",
+"width": 393,
+"height": 852,
+"x": 3010,
+"y": 0,
+"props": {
+"fill": "#0A0D19"
+}
+}
+},
+{
+"command": "frame.create",
+"as": "edit",
+"params": {
+"name": "09 — Edit kartu",
+"width": 393,
+"height": 852,
+"x": 3440,
+"y": 0,
+"props": {
+"fill": "#0A0D19"
+}
+}
+},
+{
+"command": "frame.create",
+"as": "providerform",
+"params": {
+"name": "10 — Tambah provider",
+"width": 393,
+"height": 852,
+"x": 3870,
+"y": 0,
+"props": {
+"fill": "#0A0D19"
+}
+}
+},
+{
+"command": "frame.create",
+"as": "restore",
+"params": {
+"name": "11 — Konfirmasi pemulihan",
+"width": 393,
+"height": 852,
+"x": 4300,
+"y": 0,
+"props": {
+"fill": "#0A0D19"
+}
+}
+},
+{
+"command": "frame.create",
+"as": "scanready",
+"params": {
+"name": "12 — Siap memindai",
+"width": 393,
+"height": 852,
+"x": 4730,
+"y": 0,
+"props": {
+"fill": "#0A0D19"
+}
+}
+},
+{
+"command": "node.create",
+"as": "empty status",
+"params": {
+"type": "text",
+"name": "empty status",
+"parent": {
+"$ref": "empty"
+},
+"x": 24,
+"y": 13,
+"width": 345,
+"height": 25,
+"text": "9:41",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 13,
+"fontWeight": 700,
+"fill": "#F4F5FF"
+}
+}
+},
+{
+"command": "node.create",
+"as": "empty icons",
+"params": {
+"type": "text",
+"name": "empty icons",
+"parent": {
+"$ref": "empty"
+},
+"x": 285,
+"y": 13,
+"width": 84,
+"height": 25,
+"text": "●  ▮▮  ▰",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 11,
+"fontWeight": 700,
+"fill": "#F4F5FF"
+}
+}
+},
+{
+"command": "node.create",
+"as": "empty back",
+"params": {
+"type": "text",
+"name": "empty back",
+"parent": {
+"$ref": "empty"
+},
+"x": 24,
+"y": 55,
+"width": 345,
+"height": 25,
+"text": "‹   Kembali",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 14,
+"fontWeight": 600,
+"fill": "#D8DBEA"
+}
+}
+},
+{
+"command": "node.create",
+"as": "empty eyebrow",
+"params": {
+"type": "text",
+"name": "empty eyebrow",
+"parent": {
+"$ref": "empty"
+},
+"x": 24,
+"y": 110,
+"width": 345,
+"height": 25,
+"text": "MULAI DARI SINI",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 11,
+"fontWeight": 700,
+"fill": "#A7F3E7"
+}
+}
+},
+{
+"command": "node.create",
+"as": "empty title",
+"params": {
+"type": "text",
+"name": "empty title",
+"parent": {
+"$ref": "empty"
+},
+"x": 24,
+"y": 143,
+"width": 345,
+"height": 45,
+"text": "Dompetmu,\ncaramu.",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 28,
+"fontWeight": 700,
+"fill": "#F4F5FF"
+}
+}
+},
+{
+"command": "node.create",
+"as": "empty subtitle",
+"params": {
+"type": "text",
+"name": "empty subtitle",
+"parent": {
+"$ref": "empty"
+},
+"x": 24,
+"y": 215,
+"width": 345,
+"height": 45,
+"text": "Tambahkan kartu loyalitas untuk menyimpan\nbarcode dan kode QR di satu tempat.",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 13,
+"fontWeight": 500,
+"fill": "#B8BACC"
+}
+}
+},
+{
+"command": "node.create",
+"as": "edit status",
+"params": {
+"type": "text",
+"name": "edit status",
+"parent": {
+"$ref": "edit"
+},
+"x": 24,
+"y": 13,
+"width": 345,
+"height": 25,
+"text": "9:41",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 13,
+"fontWeight": 700,
+"fill": "#F4F5FF"
+}
+}
+},
+{
+"command": "node.create",
+"as": "edit icons",
+"params": {
+"type": "text",
+"name": "edit icons",
+"parent": {
+"$ref": "edit"
+},
+"x": 285,
+"y": 13,
+"width": 84,
+"height": 25,
+"text": "●  ▮▮  ▰",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 11,
+"fontWeight": 700,
+"fill": "#F4F5FF"
+}
+}
+},
+{
+"command": "node.create",
+"as": "edit back",
+"params": {
+"type": "text",
+"name": "edit back",
+"parent": {
+"$ref": "edit"
+},
+"x": 24,
+"y": 55,
+"width": 345,
+"height": 25,
+"text": "‹   Kembali",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 14,
+"fontWeight": 600,
+"fill": "#D8DBEA"
+}
+}
+},
+{
+"command": "node.create",
+"as": "edit eyebrow",
+"params": {
+"type": "text",
+"name": "edit eyebrow",
+"parent": {
+"$ref": "edit"
+},
+"x": 24,
+"y": 110,
+"width": 345,
+"height": 25,
+"text": "KARTU  /  DETAIL",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 11,
+"fontWeight": 700,
+"fill": "#A7F3E7"
+}
+}
+},
+{
+"command": "node.create",
+"as": "edit title",
+"params": {
+"type": "text",
+"name": "edit title",
+"parent": {
+"$ref": "edit"
+},
+"x": 24,
+"y": 143,
+"width": 345,
+"height": 45,
+"text": "Edit kartu",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 28,
+"fontWeight": 700,
+"fill": "#F4F5FF"
+}
+}
+},
+{
+"command": "node.create",
+"as": "edit subtitle",
+"params": {
+"type": "text",
+"name": "edit subtitle",
+"parent": {
+"$ref": "edit"
+},
+"x": 24,
+"y": 215,
+"width": 345,
+"height": 45,
+"text": "Perbarui informasi yang tersimpan.",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 13,
+"fontWeight": 500,
+"fill": "#B8BACC"
+}
+}
+},
+{
+"command": "node.create",
+"as": "providerform status",
+"params": {
+"type": "text",
+"name": "providerform status",
+"parent": {
+"$ref": "providerform"
+},
+"x": 24,
+"y": 13,
+"width": 345,
+"height": 25,
+"text": "9:41",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 13,
+"fontWeight": 700,
+"fill": "#F4F5FF"
+}
+}
+},
+{
+"command": "node.create",
+"as": "providerform icons",
+"params": {
+"type": "text",
+"name": "providerform icons",
+"parent": {
+"$ref": "providerform"
+},
+"x": 285,
+"y": 13,
+"width": 84,
+"height": 25,
+"text": "●  ▮▮  ▰",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 11,
+"fontWeight": 700,
+"fill": "#F4F5FF"
+}
+}
+},
+{
+"command": "node.create",
+"as": "providerform back",
+"params": {
+"type": "text",
+"name": "providerform back",
+"parent": {
+"$ref": "providerform"
+},
+"x": 24,
+"y": 55,
+"width": 345,
+"height": 25,
+"text": "‹   Provider",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 14,
+"fontWeight": 600,
+"fill": "#D8DBEA"
+}
+}
+},
+{
+"command": "node.create",
+"as": "providerform eyebrow",
+"params": {
+"type": "text",
+"name": "providerform eyebrow",
+"parent": {
+"$ref": "providerform"
+},
+"x": 24,
+"y": 110,
+"width": 345,
+"height": 25,
+"text": "DIREKTORI",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 11,
+"fontWeight": 700,
+"fill": "#A7F3E7"
+}
+}
+},
+{
+"command": "node.create",
+"as": "providerform title",
+"params": {
+"type": "text",
+"name": "providerform title",
+"parent": {
+"$ref": "providerform"
+},
+"x": 24,
+"y": 143,
+"width": 345,
+"height": 45,
+"text": "Tambah provider",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 28,
+"fontWeight": 700,
+"fill": "#F4F5FF"
+}
+}
+},
+{
+"command": "node.create",
+"as": "providerform subtitle",
+"params": {
+"type": "text",
+"name": "providerform subtitle",
+"parent": {
+"$ref": "providerform"
+},
+"x": 24,
+"y": 215,
+"width": 345,
+"height": 45,
+"text": "Buat label provider untuk mengelompokkan kartu.",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 13,
+"fontWeight": 500,
+"fill": "#B8BACC"
+}
+}
+},
+{
+"command": "node.create",
+"as": "restore status",
+"params": {
+"type": "text",
+"name": "restore status",
+"parent": {
+"$ref": "restore"
+},
+"x": 24,
+"y": 13,
+"width": 345,
+"height": 25,
+"text": "9:41",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 13,
+"fontWeight": 700,
+"fill": "#F4F5FF"
+}
+}
+},
+{
+"command": "node.create",
+"as": "restore icons",
+"params": {
+"type": "text",
+"name": "restore icons",
+"parent": {
+"$ref": "restore"
+},
+"x": 285,
+"y": 13,
+"width": 84,
+"height": 25,
+"text": "●  ▮▮  ▰",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 11,
+"fontWeight": 700,
+"fill": "#F4F5FF"
+}
+}
+},
+{
+"command": "node.create",
+"as": "restore back",
+"params": {
+"type": "text",
+"name": "restore back",
+"parent": {
+"$ref": "restore"
+},
+"x": 24,
+"y": 55,
+"width": 345,
+"height": 25,
+"text": "‹   Backup",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 14,
+"fontWeight": 600,
+"fill": "#D8DBEA"
+}
+}
+},
+{
+"command": "node.create",
+"as": "restore eyebrow",
+"params": {
+"type": "text",
+"name": "restore eyebrow",
+"parent": {
+"$ref": "restore"
+},
+"x": 24,
+"y": 110,
+"width": 345,
+"height": 25,
+"text": "PEMULIHAN DATA",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 11,
+"fontWeight": 700,
+"fill": "#A7F3E7"
+}
+}
+},
+{
+"command": "node.create",
+"as": "restore title",
+"params": {
+"type": "text",
+"name": "restore title",
+"parent": {
+"$ref": "restore"
+},
+"x": 24,
+"y": 143,
+"width": 345,
+"height": 45,
+"text": "Periksa backup",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 28,
+"fontWeight": 700,
+"fill": "#F4F5FF"
+}
+}
+},
+{
+"command": "node.create",
+"as": "restore subtitle",
+"params": {
+"type": "text",
+"name": "restore subtitle",
+"parent": {
+"$ref": "restore"
+},
+"x": 24,
+"y": 215,
+"width": 345,
+"height": 45,
+"text": "Tinjau isi sebelum menambahkan ke dompet.",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 13,
+"fontWeight": 500,
+"fill": "#B8BACC"
+}
+}
+},
+{
+"command": "node.create",
+"as": "scanready status",
+"params": {
+"type": "text",
+"name": "scanready status",
+"parent": {
+"$ref": "scanready"
+},
+"x": 24,
+"y": 13,
+"width": 345,
+"height": 25,
+"text": "9:41",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 13,
+"fontWeight": 700,
+"fill": "#F4F5FF"
+}
+}
+},
+{
+"command": "node.create",
+"as": "scanready icons",
+"params": {
+"type": "text",
+"name": "scanready icons",
+"parent": {
+"$ref": "scanready"
+},
+"x": 285,
+"y": 13,
+"width": 84,
+"height": 25,
+"text": "●  ▮▮  ▰",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 11,
+"fontWeight": 700,
+"fill": "#F4F5FF"
+}
+}
+},
+{
+"command": "node.create",
+"as": "scanready back",
+"params": {
+"type": "text",
+"name": "scanready back",
+"parent": {
+"$ref": "scanready"
+},
+"x": 24,
+"y": 55,
+"width": 345,
+"height": 25,
+"text": "‹   Kembali",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 14,
+"fontWeight": 600,
+"fill": "#D8DBEA"
+}
+}
+},
+{
+"command": "node.create",
+"as": "scanready eyebrow",
+"params": {
+"type": "text",
+"name": "scanready eyebrow",
+"parent": {
+"$ref": "scanready"
+},
+"x": 24,
+"y": 110,
+"width": 345,
+"height": 25,
+"text": "KAMERA  /  QR",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 11,
+"fontWeight": 700,
+"fill": "#A7F3E7"
+}
+}
+},
+{
+"command": "node.create",
+"as": "scanready title",
+"params": {
+"type": "text",
+"name": "scanready title",
+"parent": {
+"$ref": "scanready"
+},
+"x": 24,
+"y": 143,
+"width": 345,
+"height": 45,
+"text": "Siap memindai",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 28,
+"fontWeight": 700,
+"fill": "#F4F5FF"
+}
+}
+},
+{
+"command": "node.create",
+"as": "scanready subtitle",
+"params": {
+"type": "text",
+"name": "scanready subtitle",
+"parent": {
+"$ref": "scanready"
+},
+"x": 24,
+"y": 215,
+"width": 345,
+"height": 45,
+"text": "Arahkan kamera ke kode QR kartu.",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 13,
+"fontWeight": 500,
+"fill": "#B8BACC"
+}
+}
+},
+{
+"command": "node.create",
+"as": "empty card illustration",
+"params": {
+"type": "rectangle",
+"name": "empty card illustration",
+"parent": {
+"$ref": "empty"
+},
+"x": 75,
+"y": 305,
+"width": 243,
+"height": 146,
+"props": {
+"fills": [
+{
+"type": "linearGradient",
+"stops": [
+"#20575E",
+"#36406D"
+]
+}
+],
+"cornerRadius": 23
+}
+}
+},
+{
+"command": "node.create",
+"as": "empty card label",
+"params": {
+"type": "text",
+"name": "empty card label",
+"parent": {
+"$ref": "empty"
+},
+"x": 98,
+"y": 330,
+"width": 197,
+"height": 18,
+"text": "CARD  /  VAULT",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 11,
+"fontWeight": 700,
+"fill": "#D8F6F0"
+}
+}
+},
+{
+"command": "node.create",
+"as": "empty card headline",
+"params": {
+"type": "text",
+"name": "empty card headline",
+"parent": {
+"$ref": "empty"
+},
+"x": 98,
+"y": 366,
+"width": 197,
+"height": 28,
+"text": "Kartu pertamamu",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 19,
+"fontWeight": 700,
+"fill": "#FFFFFF"
+}
+}
+},
+{
+"command": "node.create",
+"as": "empty supporting note",
+"params": {
+"type": "text",
+"name": "empty supporting note",
+"parent": {
+"$ref": "empty"
+},
+"x": 40,
+"y": 487,
+"width": 313,
+"height": 45,
+"text": "Data kartu tersimpan di aplikasi.\nTidak ada contoh kartu palsu di dompetmu.",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 12,
+"fontWeight": 500,
+"fill": "#C2C6D7"
+}
+}
+},
+{
+"command": "node.create",
+"as": "empty add button",
+"params": {
+"type": "rectangle",
+"name": "empty add button",
+"parent": {
+"$ref": "empty"
+},
+"x": 24,
+"y": 579,
+"width": 345,
+"height": 55,
+"props": {
+"fill": "#8BE4D4",
+"cornerRadius": 17,
+"stroke": "#8BE4D4",
+"strokeWeight": 1
+}
+}
+},
+{
+"command": "node.create",
+"as": "empty add label",
+"params": {
+"type": "text",
+"name": "empty add label",
+"parent": {
+"$ref": "empty"
+},
+"x": 43,
+"y": 596,
+"width": 307,
+"height": 24,
+"text": "＋    Tambah kartu",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 15,
+"fontWeight": 700,
+"fill": "#10232D"
+}
+}
+},
+{
+"command": "node.create",
+"as": "empty scan button",
+"params": {
+"type": "rectangle",
+"name": "empty scan button",
+"parent": {
+"$ref": "empty"
+},
+"x": 24,
+"y": 650,
+"width": 345,
+"height": 52,
+"props": {
+"fill": "#202636",
+"cornerRadius": 16,
+"stroke": "#454A5E",
+"strokeWeight": 1
+}
+}
+},
+{
+"command": "node.create",
+"as": "empty scan label",
+"params": {
+"type": "text",
+"name": "empty scan label",
+"parent": {
+"$ref": "empty"
+},
+"x": 43,
+"y": 665,
+"width": 307,
+"height": 24,
+"text": "Pindai kode QR",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 14,
+"fontWeight": 700,
+"fill": "#E8EBF5"
+}
+}
+},
+{
+"command": "node.create",
+"as": "empty glow teal",
+"params": {
+"type": "ellipse",
+"name": "empty glow teal",
+"parent": {
+"$ref": "empty"
+},
+"x": 56,
+"y": 704,
+"width": 148,
+"height": 138,
+"props": {
+"fill": "#27D7C4",
+"opacity": 0.34
+}
+}
+},
+{
+"command": "node.create",
+"as": "empty glow violet",
+"params": {
+"type": "ellipse",
+"name": "empty glow violet",
+"parent": {
+"$ref": "empty"
+},
+"x": 230,
+"y": 704,
+"width": 148,
+"height": 138,
+"props": {
+"fill": "#836BFF",
+"opacity": 0.3
+}
+}
+},
+{
+"command": "node.create",
+"as": "empty glass nav",
+"params": {
+"type": "rectangle",
+"name": "empty glass nav",
+"parent": {
+"$ref": "empty"
+},
+"x": 24,
+"y": 750,
+"width": 345,
+"height": 62,
+"props": {
+"fill": "#A6B9D8",
+"cornerRadius": 22,
+"stroke": "#D7E7FF",
+"strokeWeight": 1.2,
+"opacity": 0.38
+}
+}
+},
+{
+"command": "effect.add",
+"params": {
+"ids": [
+{
+"$ref": "empty glass nav"
+}
+],
+"type": "glass"
+}
+},
+{
+"command": "node.create",
+"as": "empty nav cards",
+"params": {
+"type": "text",
+"name": "empty nav cards",
+"parent": {
+"$ref": "empty"
+},
+"x": 43,
+"y": 769,
+"width": 83,
+"height": 22,
+"text": "▰  Kartu",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 12,
+"fontWeight": 700,
+"fill": "#A7F3E7"
+}
+}
+},
+{
+"command": "node.create",
+"as": "empty nav scan",
+"params": {
+"type": "text",
+"name": "empty nav scan",
+"parent": {
+"$ref": "empty"
+},
+"x": 149,
+"y": 769,
+"width": 92,
+"height": 22,
+"text": "⌗  Pindai",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 12,
+"fontWeight": 600,
+"fill": "#C3C5D4"
+}
+}
+},
+{
+"command": "node.create",
+"as": "empty nav privacy",
+"params": {
+"type": "text",
+"name": "empty nav privacy",
+"parent": {
+"$ref": "empty"
+},
+"x": 263,
+"y": 769,
+"width": 88,
+"height": 22,
+"text": "⚙  Lainnya",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 12,
+"fontWeight": 600,
+"fill": "#C3C5D4"
+}
+}
+},
+{
+"command": "node.create",
+"as": "empty gesture bar",
+"params": {
+"type": "rectangle",
+"name": "empty gesture bar",
+"parent": {
+"$ref": "empty"
+},
+"x": 144,
+"y": 834,
+"width": 105,
+"height": 4,
+"props": {
+"fill": "#E7E8F0",
+"cornerRadius": 3,
+"stroke": "#E7E8F0",
+"strokeWeight": 1
+}
+}
+},
+{
+"command": "node.create",
+"as": "edit field PROVIDER",
+"params": {
+"type": "rectangle",
+"name": "edit field PROVIDER",
+"parent": {
+"$ref": "edit"
+},
+"x": 24,
+"y": 292,
+"width": 345,
+"height": 65,
+"props": {
+"fill": "#171B2B",
+"cornerRadius": 15,
+"stroke": "#34394F",
+"strokeWeight": 1
+}
+}
+},
+{
+"command": "node.create",
+"as": "edit label PROVIDER",
+"params": {
+"type": "text",
+"name": "edit label PROVIDER",
+"parent": {
+"$ref": "edit"
+},
+"x": 42,
+"y": 301,
+"width": 306,
+"height": 16,
+"text": "PROVIDER",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 11,
+"fontWeight": 600,
+"fill": "#B8BACC"
+}
+}
+},
+{
+"command": "node.create",
+"as": "edit value PROVIDER",
+"params": {
+"type": "text",
+"name": "edit value PROVIDER",
+"parent": {
+"$ref": "edit"
+},
+"x": 42,
+"y": 324,
+"width": 306,
+"height": 23,
+"text": "Kopi Sore",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 14,
+"fontWeight": 500,
+"fill": "#F4F5FF"
+}
+}
+},
+{
+"command": "node.create",
+"as": "edit field NOMOR KARTU",
+"params": {
+"type": "rectangle",
+"name": "edit field NOMOR KARTU",
+"parent": {
+"$ref": "edit"
+},
+"x": 24,
+"y": 377,
+"width": 345,
+"height": 65,
+"props": {
+"fill": "#171B2B",
+"cornerRadius": 15,
+"stroke": "#34394F",
+"strokeWeight": 1
+}
+}
+},
+{
+"command": "node.create",
+"as": "edit label NOMOR KARTU",
+"params": {
+"type": "text",
+"name": "edit label NOMOR KARTU",
+"parent": {
+"$ref": "edit"
+},
+"x": 42,
+"y": 386,
+"width": 306,
+"height": 16,
+"text": "NOMOR KARTU",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 11,
+"fontWeight": 600,
+"fill": "#B8BACC"
+}
+}
+},
+{
+"command": "node.create",
+"as": "edit value NOMOR KARTU",
+"params": {
+"type": "text",
+"name": "edit value NOMOR KARTU",
+"parent": {
+"$ref": "edit"
+},
+"x": 42,
+"y": 409,
+"width": 306,
+"height": 23,
+"text": "•••• 2841",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 14,
+"fontWeight": 500,
+"fill": "#F4F5FF"
+}
+}
+},
+{
+"command": "node.create",
+"as": "edit field NAMA PEMEGANG",
+"params": {
+"type": "rectangle",
+"name": "edit field NAMA PEMEGANG",
+"parent": {
+"$ref": "edit"
+},
+"x": 24,
+"y": 462,
+"width": 345,
+"height": 65,
+"props": {
+"fill": "#171B2B",
+"cornerRadius": 15,
+"stroke": "#34394F",
+"strokeWeight": 1
+}
+}
+},
+{
+"command": "node.create",
+"as": "edit label NAMA PEMEGANG",
+"params": {
+"type": "text",
+"name": "edit label NAMA PEMEGANG",
+"parent": {
+"$ref": "edit"
+},
+"x": 42,
+"y": 471,
+"width": 306,
+"height": 16,
+"text": "NAMA PEMEGANG",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 11,
+"fontWeight": 600,
+"fill": "#B8BACC"
+}
+}
+},
+{
+"command": "node.create",
+"as": "edit value NAMA PEMEGANG",
+"params": {
+"type": "text",
+"name": "edit value NAMA PEMEGANG",
+"parent": {
+"$ref": "edit"
+},
+"x": 42,
+"y": 494,
+"width": 306,
+"height": 23,
+"text": "Nama pemegang",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 14,
+"fontWeight": 500,
+"fill": "#F4F5FF"
+}
+}
+},
+{
+"command": "node.create",
+"as": "edit field TIPE KODE",
+"params": {
+"type": "rectangle",
+"name": "edit field TIPE KODE",
+"parent": {
+"$ref": "edit"
+},
+"x": 24,
+"y": 547,
+"width": 345,
+"height": 65,
+"props": {
+"fill": "#171B2B",
+"cornerRadius": 15,
+"stroke": "#34394F",
+"strokeWeight": 1
+}
+}
+},
+{
+"command": "node.create",
+"as": "edit label TIPE KODE",
+"params": {
+"type": "text",
+"name": "edit label TIPE KODE",
+"parent": {
+"$ref": "edit"
+},
+"x": 42,
+"y": 556,
+"width": 306,
+"height": 16,
+"text": "TIPE KODE",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 11,
+"fontWeight": 600,
+"fill": "#B8BACC"
+}
+}
+},
+{
+"command": "node.create",
+"as": "edit value TIPE KODE",
+"params": {
+"type": "text",
+"name": "edit value TIPE KODE",
+"parent": {
+"$ref": "edit"
+},
+"x": 42,
+"y": 579,
+"width": 306,
+"height": 23,
+"text": "QR",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 14,
+"fontWeight": 500,
+"fill": "#F4F5FF"
+}
+}
+},
+{
+"command": "node.create",
+"as": "edit save",
+"params": {
+"type": "rectangle",
+"name": "edit save",
+"parent": {
+"$ref": "edit"
+},
+"x": 24,
+"y": 644,
+"width": 345,
+"height": 52,
+"props": {
+"fill": "#8BE4D4",
+"cornerRadius": 16,
+"stroke": "#8BE4D4",
+"strokeWeight": 1
+}
+}
+},
+{
+"command": "node.create",
+"as": "edit save label",
+"params": {
+"type": "text",
+"name": "edit save label",
+"parent": {
+"$ref": "edit"
+},
+"x": 42,
+"y": 658,
+"width": 309,
+"height": 24,
+"text": "Simpan perubahan",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 14,
+"fontWeight": 700,
+"fill": "#10232D"
+}
+}
+},
+{
+"command": "node.create",
+"as": "edit delete",
+"params": {
+"type": "text",
+"name": "edit delete",
+"parent": {
+"$ref": "edit"
+},
+"x": 24,
+"y": 708,
+"width": 345,
+"height": 23,
+"text": "Hapus kartu",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 12,
+"fontWeight": 600,
+"fill": "#FF9C9C"
+}
+}
+},
+{
+"command": "node.create",
+"as": "edit glow teal",
+"params": {
+"type": "ellipse",
+"name": "edit glow teal",
+"parent": {
+"$ref": "edit"
+},
+"x": 56,
+"y": 704,
+"width": 148,
+"height": 138,
+"props": {
+"fill": "#27D7C4",
+"opacity": 0.34
+}
+}
+},
+{
+"command": "node.create",
+"as": "edit glow violet",
+"params": {
+"type": "ellipse",
+"name": "edit glow violet",
+"parent": {
+"$ref": "edit"
+},
+"x": 230,
+"y": 704,
+"width": 148,
+"height": 138,
+"props": {
+"fill": "#836BFF",
+"opacity": 0.3
+}
+}
+},
+{
+"command": "node.create",
+"as": "edit glass nav",
+"params": {
+"type": "rectangle",
+"name": "edit glass nav",
+"parent": {
+"$ref": "edit"
+},
+"x": 24,
+"y": 750,
+"width": 345,
+"height": 62,
+"props": {
+"fill": "#A6B9D8",
+"cornerRadius": 22,
+"stroke": "#D7E7FF",
+"strokeWeight": 1.2,
+"opacity": 0.38
+}
+}
+},
+{
+"command": "effect.add",
+"params": {
+"ids": [
+{
+"$ref": "edit glass nav"
+}
+],
+"type": "glass"
+}
+},
+{
+"command": "node.create",
+"as": "edit nav cards",
+"params": {
+"type": "text",
+"name": "edit nav cards",
+"parent": {
+"$ref": "edit"
+},
+"x": 43,
+"y": 769,
+"width": 83,
+"height": 22,
+"text": "▰  Kartu",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 12,
+"fontWeight": 700,
+"fill": "#A7F3E7"
+}
+}
+},
+{
+"command": "node.create",
+"as": "edit nav scan",
+"params": {
+"type": "text",
+"name": "edit nav scan",
+"parent": {
+"$ref": "edit"
+},
+"x": 149,
+"y": 769,
+"width": 92,
+"height": 22,
+"text": "⌗  Pindai",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 12,
+"fontWeight": 600,
+"fill": "#C3C5D4"
+}
+}
+},
+{
+"command": "node.create",
+"as": "edit nav privacy",
+"params": {
+"type": "text",
+"name": "edit nav privacy",
+"parent": {
+"$ref": "edit"
+},
+"x": 263,
+"y": 769,
+"width": 88,
+"height": 22,
+"text": "⚙  Lainnya",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 12,
+"fontWeight": 600,
+"fill": "#C3C5D4"
+}
+}
+},
+{
+"command": "node.create",
+"as": "edit gesture bar",
+"params": {
+"type": "rectangle",
+"name": "edit gesture bar",
+"parent": {
+"$ref": "edit"
+},
+"x": 144,
+"y": 834,
+"width": 105,
+"height": 4,
+"props": {
+"fill": "#E7E8F0",
+"cornerRadius": 3,
+"stroke": "#E7E8F0",
+"strokeWeight": 1
+}
+}
+},
+{
+"command": "node.create",
+"as": "provider form field NAMA PROVIDER",
+"params": {
+"type": "rectangle",
+"name": "provider form field NAMA PROVIDER",
+"parent": {
+"$ref": "providerform"
+},
+"x": 24,
+"y": 300,
+"width": 345,
+"height": 68,
+"props": {
+"fill": "#171B2B",
+"cornerRadius": 15,
+"stroke": "#34394F",
+"strokeWeight": 1
+}
+}
+},
+{
+"command": "node.create",
+"as": "provider form label NAMA PROVIDER",
+"params": {
+"type": "text",
+"name": "provider form label NAMA PROVIDER",
+"parent": {
+"$ref": "providerform"
+},
+"x": 42,
+"y": 310,
+"width": 306,
+"height": 16,
+"text": "NAMA PROVIDER",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 11,
+"fontWeight": 600,
+"fill": "#B8BACC"
+}
+}
+},
+{
+"command": "node.create",
+"as": "provider form value NAMA PROVIDER",
+"params": {
+"type": "text",
+"name": "provider form value NAMA PROVIDER",
+"parent": {
+"$ref": "providerform"
+},
+"x": 42,
+"y": 334,
+"width": 306,
+"height": 23,
+"text": "Contoh: Kopi Sore",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 14,
+"fontWeight": 500,
+"fill": "#F4F5FF"
+}
+}
+},
+{
+"command": "node.create",
+"as": "provider form field FORMAT KODE",
+"params": {
+"type": "rectangle",
+"name": "provider form field FORMAT KODE",
+"parent": {
+"$ref": "providerform"
+},
+"x": 24,
+"y": 392,
+"width": 345,
+"height": 68,
+"props": {
+"fill": "#171B2B",
+"cornerRadius": 15,
+"stroke": "#34394F",
+"strokeWeight": 1
+}
+}
+},
+{
+"command": "node.create",
+"as": "provider form label FORMAT KODE",
+"params": {
+"type": "text",
+"name": "provider form label FORMAT KODE",
+"parent": {
+"$ref": "providerform"
+},
+"x": 42,
+"y": 402,
+"width": 306,
+"height": 16,
+"text": "FORMAT KODE",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 11,
+"fontWeight": 600,
+"fill": "#B8BACC"
+}
+}
+},
+{
+"command": "node.create",
+"as": "provider form value FORMAT KODE",
+"params": {
+"type": "text",
+"name": "provider form value FORMAT KODE",
+"parent": {
+"$ref": "providerform"
+},
+"x": 42,
+"y": 426,
+"width": 306,
+"height": 23,
+"text": "QR",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 14,
+"fontWeight": 500,
+"fill": "#F4F5FF"
+}
+}
+},
+{
+"command": "node.create",
+"as": "provider form field NEGARA (OPSIONAL)",
+"params": {
+"type": "rectangle",
+"name": "provider form field NEGARA (OPSIONAL)",
+"parent": {
+"$ref": "providerform"
+},
+"x": 24,
+"y": 484,
+"width": 345,
+"height": 68,
+"props": {
+"fill": "#171B2B",
+"cornerRadius": 15,
+"stroke": "#34394F",
+"strokeWeight": 1
+}
+}
+},
+{
+"command": "node.create",
+"as": "provider form label NEGARA (OPSIONAL)",
+"params": {
+"type": "text",
+"name": "provider form label NEGARA (OPSIONAL)",
+"parent": {
+"$ref": "providerform"
+},
+"x": 42,
+"y": 494,
+"width": 306,
+"height": 16,
+"text": "NEGARA (OPSIONAL)",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 11,
+"fontWeight": 600,
+"fill": "#B8BACC"
+}
+}
+},
+{
+"command": "node.create",
+"as": "provider form value NEGARA (OPSIONAL)",
+"params": {
+"type": "text",
+"name": "provider form value NEGARA (OPSIONAL)",
+"parent": {
+"$ref": "providerform"
+},
+"x": 42,
+"y": 518,
+"width": 306,
+"height": 23,
+"text": "Indonesia",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 14,
+"fontWeight": 500,
+"fill": "#F4F5FF"
+}
+}
+},
+{
+"command": "node.create",
+"as": "provider save",
+"params": {
+"type": "rectangle",
+"name": "provider save",
+"parent": {
+"$ref": "providerform"
+},
+"x": 24,
+"y": 596,
+"width": 345,
+"height": 54,
+"props": {
+"fill": "#8BE4D4",
+"cornerRadius": 17,
+"stroke": "#8BE4D4",
+"strokeWeight": 1
+}
+}
+},
+{
+"command": "node.create",
+"as": "provider save label",
+"params": {
+"type": "text",
+"name": "provider save label",
+"parent": {
+"$ref": "providerform"
+},
+"x": 42,
+"y": 612,
+"width": 309,
+"height": 24,
+"text": "Simpan provider",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 14,
+"fontWeight": 700,
+"fill": "#10232D"
+}
+}
+},
+{
+"command": "node.create",
+"as": "provider form note",
+"params": {
+"type": "text",
+"name": "provider form note",
+"parent": {
+"$ref": "providerform"
+},
+"x": 36,
+"y": 674,
+"width": 321,
+"height": 42,
+"text": "Provider menyimpan metadata pengelompokan,\nbukan data dari penerbit kartu.",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 11,
+"fontWeight": 500,
+"fill": "#B8BACC"
+}
+}
+},
+{
+"command": "node.create",
+"as": "providerform glow teal",
+"params": {
+"type": "ellipse",
+"name": "providerform glow teal",
+"parent": {
+"$ref": "providerform"
+},
+"x": 56,
+"y": 704,
+"width": 148,
+"height": 138,
+"props": {
+"fill": "#27D7C4",
+"opacity": 0.34
+}
+}
+},
+{
+"command": "node.create",
+"as": "providerform glow violet",
+"params": {
+"type": "ellipse",
+"name": "providerform glow violet",
+"parent": {
+"$ref": "providerform"
+},
+"x": 230,
+"y": 704,
+"width": 148,
+"height": 138,
+"props": {
+"fill": "#836BFF",
+"opacity": 0.3
+}
+}
+},
+{
+"command": "node.create",
+"as": "providerform glass nav",
+"params": {
+"type": "rectangle",
+"name": "providerform glass nav",
+"parent": {
+"$ref": "providerform"
+},
+"x": 24,
+"y": 750,
+"width": 345,
+"height": 62,
+"props": {
+"fill": "#A6B9D8",
+"cornerRadius": 22,
+"stroke": "#D7E7FF",
+"strokeWeight": 1.2,
+"opacity": 0.38
+}
+}
+},
+{
+"command": "effect.add",
+"params": {
+"ids": [
+{
+"$ref": "providerform glass nav"
+}
+],
+"type": "glass"
+}
+},
+{
+"command": "node.create",
+"as": "providerform nav cards",
+"params": {
+"type": "text",
+"name": "providerform nav cards",
+"parent": {
+"$ref": "providerform"
+},
+"x": 43,
+"y": 769,
+"width": 83,
+"height": 22,
+"text": "▰  Kartu",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 12,
+"fontWeight": 600,
+"fill": "#C3C5D4"
+}
+}
+},
+{
+"command": "node.create",
+"as": "providerform nav scan",
+"params": {
+"type": "text",
+"name": "providerform nav scan",
+"parent": {
+"$ref": "providerform"
+},
+"x": 149,
+"y": 769,
+"width": 92,
+"height": 22,
+"text": "⌗  Pindai",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 12,
+"fontWeight": 600,
+"fill": "#C3C5D4"
+}
+}
+},
+{
+"command": "node.create",
+"as": "providerform nav privacy",
+"params": {
+"type": "text",
+"name": "providerform nav privacy",
+"parent": {
+"$ref": "providerform"
+},
+"x": 263,
+"y": 769,
+"width": 88,
+"height": 22,
+"text": "⚙  Lainnya",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 12,
+"fontWeight": 700,
+"fill": "#A7F3E7"
+}
+}
+},
+{
+"command": "node.create",
+"as": "providerform gesture bar",
+"params": {
+"type": "rectangle",
+"name": "providerform gesture bar",
+"parent": {
+"$ref": "providerform"
+},
+"x": 144,
+"y": 834,
+"width": 105,
+"height": 4,
+"props": {
+"fill": "#E7E8F0",
+"cornerRadius": 3,
+"stroke": "#E7E8F0",
+"strokeWeight": 1
+}
+}
+},
+{
+"command": "node.create",
+"as": "restore preview",
+"params": {
+"type": "rectangle",
+"name": "restore preview",
+"parent": {
+"$ref": "restore"
+},
+"x": 24,
+"y": 290,
+"width": 345,
+"height": 175,
+"props": {
+"fill": "#171B2B",
+"cornerRadius": 18,
+"stroke": "#34394F",
+"strokeWeight": 1
+}
+}
+},
+{
+"command": "node.create",
+"as": "restore preview title",
+"params": {
+"type": "text",
+"name": "restore preview title",
+"parent": {
+"$ref": "restore"
+},
+"x": 43,
+"y": 309,
+"width": 300,
+"height": 18,
+"text": "BACKUP JSON",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 11,
+"fontWeight": 700,
+"fill": "#A7F3E7"
+}
+}
+},
+{
+"command": "node.create",
+"as": "restore preview data",
+"params": {
+"type": "text",
+"name": "restore preview data",
+"parent": {
+"$ref": "restore"
+},
+"x": 43,
+"y": 342,
+"width": 295,
+"height": 83,
+"text": "Provider     2\nKartu           4\nFormat       JSON",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 13,
+"fontWeight": 600,
+"fill": "#E7E9F3"
+}
+}
+},
+{
+"command": "node.create",
+"as": "restore additive warning",
+"params": {
+"type": "text",
+"name": "restore additive warning",
+"parent": {
+"$ref": "restore"
+},
+"x": 34,
+"y": 489,
+"width": 325,
+"height": 44,
+"text": "Pemulihan menambahkan data; belum ada\npemeriksaan duplikasi otomatis.",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 12,
+"fontWeight": 600,
+"fill": "#FFE0B5"
+}
+}
+},
+{
+"command": "node.create",
+"as": "restore confirm",
+"params": {
+"type": "rectangle",
+"name": "restore confirm",
+"parent": {
+"$ref": "restore"
+},
+"x": 24,
+"y": 571,
+"width": 345,
+"height": 54,
+"props": {
+"fill": "#8BE4D4",
+"cornerRadius": 17,
+"stroke": "#8BE4D4",
+"strokeWeight": 1
+}
+}
+},
+{
+"command": "node.create",
+"as": "restore confirm label",
+"params": {
+"type": "text",
+"name": "restore confirm label",
+"parent": {
+"$ref": "restore"
+},
+"x": 42,
+"y": 587,
+"width": 309,
+"height": 24,
+"text": "Tambahkan ke dompet",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 14,
+"fontWeight": 700,
+"fill": "#10232D"
+}
+}
+},
+{
+"command": "node.create",
+"as": "restore cancel",
+"params": {
+"type": "rectangle",
+"name": "restore cancel",
+"parent": {
+"$ref": "restore"
+},
+"x": 24,
+"y": 640,
+"width": 345,
+"height": 50,
+"props": {
+"fill": "#202636",
+"cornerRadius": 16,
+"stroke": "#454A5E",
+"strokeWeight": 1
+}
+}
+},
+{
+"command": "node.create",
+"as": "restore cancel label",
+"params": {
+"type": "text",
+"name": "restore cancel label",
+"parent": {
+"$ref": "restore"
+},
+"x": 42,
+"y": 654,
+"width": 309,
+"height": 22,
+"text": "Batal",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 13,
+"fontWeight": 600,
+"fill": "#E1E4F0"
+}
+}
+},
+{
+"command": "node.create",
+"as": "restore trust",
+"params": {
+"type": "text",
+"name": "restore trust",
+"parent": {
+"$ref": "restore"
+},
+"x": 30,
+"y": 706,
+"width": 333,
+"height": 20,
+"text": "Lanjutkan hanya untuk file yang kamu percaya.",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 11,
+"fontWeight": 500,
+"fill": "#A7A9BE"
+}
+}
+},
+{
+"command": "node.create",
+"as": "restore glow teal",
+"params": {
+"type": "ellipse",
+"name": "restore glow teal",
+"parent": {
+"$ref": "restore"
+},
+"x": 56,
+"y": 704,
+"width": 148,
+"height": 138,
+"props": {
+"fill": "#27D7C4",
+"opacity": 0.34
+}
+}
+},
+{
+"command": "node.create",
+"as": "restore glow violet",
+"params": {
+"type": "ellipse",
+"name": "restore glow violet",
+"parent": {
+"$ref": "restore"
+},
+"x": 230,
+"y": 704,
+"width": 148,
+"height": 138,
+"props": {
+"fill": "#836BFF",
+"opacity": 0.3
+}
+}
+},
+{
+"command": "node.create",
+"as": "restore glass nav",
+"params": {
+"type": "rectangle",
+"name": "restore glass nav",
+"parent": {
+"$ref": "restore"
+},
+"x": 24,
+"y": 750,
+"width": 345,
+"height": 62,
+"props": {
+"fill": "#A6B9D8",
+"cornerRadius": 22,
+"stroke": "#D7E7FF",
+"strokeWeight": 1.2,
+"opacity": 0.38
+}
+}
+},
+{
+"command": "effect.add",
+"params": {
+"ids": [
+{
+"$ref": "restore glass nav"
+}
+],
+"type": "glass"
+}
+},
+{
+"command": "node.create",
+"as": "restore nav cards",
+"params": {
+"type": "text",
+"name": "restore nav cards",
+"parent": {
+"$ref": "restore"
+},
+"x": 43,
+"y": 769,
+"width": 83,
+"height": 22,
+"text": "▰  Kartu",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 12,
+"fontWeight": 600,
+"fill": "#C3C5D4"
+}
+}
+},
+{
+"command": "node.create",
+"as": "restore nav scan",
+"params": {
+"type": "text",
+"name": "restore nav scan",
+"parent": {
+"$ref": "restore"
+},
+"x": 149,
+"y": 769,
+"width": 92,
+"height": 22,
+"text": "⌗  Pindai",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 12,
+"fontWeight": 600,
+"fill": "#C3C5D4"
+}
+}
+},
+{
+"command": "node.create",
+"as": "restore nav privacy",
+"params": {
+"type": "text",
+"name": "restore nav privacy",
+"parent": {
+"$ref": "restore"
+},
+"x": 263,
+"y": 769,
+"width": 88,
+"height": 22,
+"text": "⚙  Lainnya",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 12,
+"fontWeight": 700,
+"fill": "#A7F3E7"
+}
+}
+},
+{
+"command": "node.create",
+"as": "restore gesture bar",
+"params": {
+"type": "rectangle",
+"name": "restore gesture bar",
+"parent": {
+"$ref": "restore"
+},
+"x": 144,
+"y": 834,
+"width": 105,
+"height": 4,
+"props": {
+"fill": "#E7E8F0",
+"cornerRadius": 3,
+"stroke": "#E7E8F0",
+"strokeWeight": 1
+}
+}
+},
+{
+"command": "node.create",
+"as": "scan camera preview",
+"params": {
+"type": "rectangle",
+"name": "scan camera preview",
+"parent": {
+"$ref": "scanready"
+},
+"x": 24,
+"y": 278,
+"width": 345,
+"height": 279,
+"props": {
+"fill": "#0C1220",
+"cornerRadius": 22,
+"stroke": "#414B62",
+"strokeWeight": 1
+}
+}
+},
+{
+"command": "node.create",
+"as": "scanfinder top left",
+"params": {
+"type": "line",
+"name": "scanfinder top left",
+"parent": {
+"$ref": "scanready"
+},
+"x": 69,
+"y": 331,
+"width": 43,
+"height": 2,
+"props": {
+"stroke": "#9AF3E0",
+"strokeWeight": 3
+}
+}
+},
+{
+"command": "node.create",
+"as": "scanfinder top right",
+"params": {
+"type": "line",
+"name": "scanfinder top right",
+"parent": {
+"$ref": "scanready"
+},
+"x": 282,
+"y": 331,
+"width": 43,
+"height": 2,
+"props": {
+"stroke": "#9AF3E0",
+"strokeWeight": 3
+}
+}
+},
+{
+"command": "node.create",
+"as": "scanfinder bottom left",
+"params": {
+"type": "line",
+"name": "scanfinder bottom left",
+"parent": {
+"$ref": "scanready"
+},
+"x": 69,
+"y": 500,
+"width": 43,
+"height": 2,
+"props": {
+"stroke": "#9AF3E0",
+"strokeWeight": 3
+}
+}
+},
+{
+"command": "node.create",
+"as": "scanfinder bottom right",
+"params": {
+"type": "line",
+"name": "scanfinder bottom right",
+"parent": {
+"$ref": "scanready"
+},
+"x": 282,
+"y": 500,
+"width": 43,
+"height": 2,
+"props": {
+"stroke": "#9AF3E0",
+"strokeWeight": 3
+}
+}
+},
+{
+"command": "node.create",
+"as": "scan permission prompt",
+"params": {
+"type": "text",
+"name": "scan permission prompt",
+"parent": {
+"$ref": "scanready"
+},
+"x": 42,
+"y": 588,
+"width": 309,
+"height": 24,
+"text": "Izinkan akses kamera untuk mulai.",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 13,
+"fontWeight": 600,
+"fill": "#E7E9F3"
+}
+}
+},
+{
+"command": "node.create",
+"as": "scan start camera",
+"params": {
+"type": "rectangle",
+"name": "scan start camera",
+"parent": {
+"$ref": "scanready"
+},
+"x": 24,
+"y": 640,
+"width": 345,
+"height": 54,
+"props": {
+"fill": "#8BE4D4",
+"cornerRadius": 17,
+"stroke": "#8BE4D4",
+"strokeWeight": 1
+}
+}
+},
+{
+"command": "node.create",
+"as": "scan start label",
+"params": {
+"type": "text",
+"name": "scan start label",
+"parent": {
+"$ref": "scanready"
+},
+"x": 42,
+"y": 656,
+"width": 309,
+"height": 24,
+"text": "Mulai pemindaian QR",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 14,
+"fontWeight": 700,
+"fill": "#10232D"
+}
+}
+},
+{
+"command": "node.create",
+"as": "scanready permission note duplicate",
+"params": {
+"type": "text",
+"name": "scan permission note",
+"parent": {
+"$ref": "scanready"
+},
+"x": 30,
+"y": 709,
+"width": 333,
+"height": 20,
+"text": "Jika izin ditolak, masukkan kode manual.",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 11,
+"fontWeight": 500,
+"fill": "#B8BACC"
+}
+}
+},
+{
+"command": "node.create",
+"as": "scanready glow teal",
+"params": {
+"type": "ellipse",
+"name": "scanready glow teal",
+"parent": {
+"$ref": "scanready"
+},
+"x": 56,
+"y": 704,
+"width": 148,
+"height": 138,
+"props": {
+"fill": "#27D7C4",
+"opacity": 0.34
+}
+}
+},
+{
+"command": "node.create",
+"as": "scanready glow violet",
+"params": {
+"type": "ellipse",
+"name": "scanready glow violet",
+"parent": {
+"$ref": "scanready"
+},
+"x": 230,
+"y": 704,
+"width": 148,
+"height": 138,
+"props": {
+"fill": "#836BFF",
+"opacity": 0.3
+}
+}
+},
+{
+"command": "node.create",
+"as": "scanready glass nav",
+"params": {
+"type": "rectangle",
+"name": "scanready glass nav",
+"parent": {
+"$ref": "scanready"
+},
+"x": 24,
+"y": 750,
+"width": 345,
+"height": 62,
+"props": {
+"fill": "#A6B9D8",
+"cornerRadius": 22,
+"stroke": "#D7E7FF",
+"strokeWeight": 1.2,
+"opacity": 0.38
+}
+}
+},
+{
+"command": "effect.add",
+"params": {
+"ids": [
+{
+"$ref": "scanready glass nav"
+}
+],
+"type": "glass"
+}
+},
+{
+"command": "node.create",
+"as": "scanready nav cards",
+"params": {
+"type": "text",
+"name": "scanready nav cards",
+"parent": {
+"$ref": "scanready"
+},
+"x": 43,
+"y": 769,
+"width": 83,
+"height": 22,
+"text": "▰  Kartu",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 12,
+"fontWeight": 600,
+"fill": "#C3C5D4"
+}
+}
+},
+{
+"command": "node.create",
+"as": "scanready nav scan",
+"params": {
+"type": "text",
+"name": "scanready nav scan",
+"parent": {
+"$ref": "scanready"
+},
+"x": 149,
+"y": 769,
+"width": 92,
+"height": 22,
+"text": "⌗  Pindai",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 12,
+"fontWeight": 700,
+"fill": "#A7F3E7"
+}
+}
+},
+{
+"command": "node.create",
+"as": "scanready nav privacy",
+"params": {
+"type": "text",
+"name": "scanready nav privacy",
+"parent": {
+"$ref": "scanready"
+},
+"x": 263,
+"y": 769,
+"width": 88,
+"height": 22,
+"text": "⚙  Lainnya",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 12,
+"fontWeight": 600,
+"fill": "#C3C5D4"
+}
+}
+},
+{
+"command": "node.create",
+"as": "scanready gesture bar",
+"params": {
+"type": "rectangle",
+"name": "scanready gesture bar",
+"parent": {
+"$ref": "scanready"
+},
+"x": 144,
+"y": 834,
+"width": 105,
+"height": 4,
+"props": {
+"fill": "#E7E8F0",
+"cornerRadius": 3,
+"stroke": "#E7E8F0",
+"strokeWeight": 1
+}
+}
+},
+{
+"command": "frame.create",
+"as": "scanresult",
+"params": {
+"name": "13 — Kode QR ditemukan",
+"width": 393,
+"height": 852,
+"x": 5160,
+"y": 0,
+"props": {
+"fill": "#0A0D19"
+}
+}
+},
+{
+"command": "frame.create",
+"as": "delete",
+"params": {
+"name": "14 — Konfirmasi hapus",
+"width": 393,
+"height": 852,
+"x": 5590,
+"y": 0,
+"props": {
+"fill": "#0A0D19"
+}
+}
+},
+{
+"command": "node.create",
+"as": "scanresult status",
+"params": {
+"type": "text",
+"name": "scanresult status",
+"parent": {
+"$ref": "scanresult"
+},
+"x": 24,
+"y": 13,
+"width": 345,
+"height": 26,
+"text": "9:41",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 13,
+"fontWeight": 700,
+"fill": "#F4F5FF"
+}
+}
+},
+{
+"command": "node.create",
+"as": "scanresult icons",
+"params": {
+"type": "text",
+"name": "scanresult icons",
+"parent": {
+"$ref": "scanresult"
+},
+"x": 285,
+"y": 13,
+"width": 84,
+"height": 26,
+"text": "●  ▮▮  ▰",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 11,
+"fontWeight": 700,
+"fill": "#F4F5FF"
+}
+}
+},
+{
+"command": "node.create",
+"as": "scanresult back",
+"params": {
+"type": "text",
+"name": "scanresult back",
+"parent": {
+"$ref": "scanresult"
+},
+"x": 24,
+"y": 55,
+"width": 345,
+"height": 26,
+"text": "‹   Pindai QR",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 14,
+"fontWeight": 600,
+"fill": "#D8DBEA"
+}
+}
+},
+{
+"command": "node.create",
+"as": "scanresult eyebrow",
+"params": {
+"type": "text",
+"name": "scanresult eyebrow",
+"parent": {
+"$ref": "scanresult"
+},
+"x": 24,
+"y": 110,
+"width": 345,
+"height": 26,
+"text": "HASIL PEMINDAIAN",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 11,
+"fontWeight": 700,
+"fill": "#A7F3E7"
+}
+}
+},
+{
+"command": "node.create",
+"as": "scanresult title",
+"params": {
+"type": "text",
+"name": "scanresult title",
+"parent": {
+"$ref": "scanresult"
+},
+"x": 24,
+"y": 143,
+"width": 345,
+"height": 26,
+"text": "Kode ditemukan",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 28,
+"fontWeight": 700,
+"fill": "#F4F5FF"
+}
+}
+},
+{
+"command": "node.create",
+"as": "scanresult intro",
+"params": {
+"type": "text",
+"name": "scanresult intro",
+"parent": {
+"$ref": "scanresult"
+},
+"x": 24,
+"y": 197,
+"width": 345,
+"height": 26,
+"text": "Periksa nilai sebelum menyimpannya.",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 13,
+"fontWeight": 500,
+"fill": "#B8BACC"
+}
+}
+},
+{
+"command": "node.create",
+"as": "scanresult code panel",
+"params": {
+"type": "rectangle",
+"name": "scanresult code panel",
+"parent": {
+"$ref": "scanresult"
+},
+"x": 24,
+"y": 265,
+"width": 345,
+"height": 154,
+"props": {
+"fill": "#171B2B",
+"cornerRadius": 20,
+"stroke": "#34394F",
+"strokeWeight": 1
+}
+}
+},
+{
+"command": "node.create",
+"as": "scanresult code label",
+"params": {
+"type": "text",
+"name": "scanresult code label",
+"parent": {
+"$ref": "scanresult"
+},
+"x": 43,
+"y": 283,
+"width": 300,
+"height": 18,
+"text": "KODE QR  ·  NILAI DITEMUKAN",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 11,
+"fontWeight": 700,
+"fill": "#A7F3E7"
+}
+}
+},
+{
+"command": "node.create",
+"as": "scanresult code value",
+"params": {
+"type": "text",
+"name": "scanresult code value",
+"parent": {
+"$ref": "scanresult"
+},
+"x": 43,
+"y": 318,
+"width": 300,
+"height": 31,
+"text": "••••••••••••••",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 21,
+"fontWeight": 700,
+"fill": "#F4F5FF"
+}
+}
+},
+{
+"command": "node.create",
+"as": "scanresult code explanation",
+"params": {
+"type": "text",
+"name": "scanresult code explanation",
+"parent": {
+"$ref": "scanresult"
+},
+"x": 43,
+"y": 366,
+"width": 300,
+"height": 20,
+"text": "Nilai ditampilkan tersamarkan di preview.",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 11,
+"fontWeight": 500,
+"fill": "#B8BACC"
+}
+}
+},
+{
+"command": "node.create",
+"as": "scanresult provider field",
+"params": {
+"type": "rectangle",
+"name": "scanresult provider field",
+"parent": {
+"$ref": "scanresult"
+},
+"x": 24,
+"y": 452,
+"width": 345,
+"height": 66,
+"props": {
+"fill": "#171B2B",
+"cornerRadius": 15,
+"stroke": "#34394F",
+"strokeWeight": 1
+}
+}
+},
+{
+"command": "node.create",
+"as": "scanresult provider label",
+"params": {
+"type": "text",
+"name": "scanresult provider label",
+"parent": {
+"$ref": "scanresult"
+},
+"x": 42,
+"y": 462,
+"width": 300,
+"height": 16,
+"text": "PROVIDER",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 11,
+"fontWeight": 600,
+"fill": "#B8BACC"
+}
+}
+},
+{
+"command": "node.create",
+"as": "scanresult provider value",
+"params": {
+"type": "text",
+"name": "scanresult provider value",
+"parent": {
+"$ref": "scanresult"
+},
+"x": 42,
+"y": 485,
+"width": 300,
+"height": 22,
+"text": "Pilih atau tambahkan provider",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 13,
+"fontWeight": 500,
+"fill": "#F4F5FF"
+}
+}
+},
+{
+"command": "node.create",
+"as": "scanresult save button",
+"params": {
+"type": "rectangle",
+"name": "scanresult save button",
+"parent": {
+"$ref": "scanresult"
+},
+"x": 24,
+"y": 545,
+"width": 345,
+"height": 54,
+"props": {
+"fill": "#8BE4D4",
+"cornerRadius": 17,
+"stroke": "#8BE4D4",
+"strokeWeight": 1
+}
+}
+},
+{
+"command": "node.create",
+"as": "scanresult save label",
+"params": {
+"type": "text",
+"name": "scanresult save label",
+"parent": {
+"$ref": "scanresult"
+},
+"x": 42,
+"y": 561,
+"width": 309,
+"height": 24,
+"text": "Simpan kartu",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 14,
+"fontWeight": 700,
+"fill": "#10232D"
+}
+}
+},
+{
+"command": "node.create",
+"as": "scanresult retry",
+"params": {
+"type": "text",
+"name": "scanresult retry",
+"parent": {
+"$ref": "scanresult"
+},
+"x": 24,
+"y": 625,
+"width": 345,
+"height": 24,
+"text": "Pindai lagi",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 13,
+"fontWeight": 600,
+"fill": "#DCE1EF"
+}
+}
+},
+{
+"command": "node.create",
+"as": "scanresult privacy",
+"params": {
+"type": "text",
+"name": "scanresult privacy",
+"parent": {
+"$ref": "scanresult"
+},
+"x": 30,
+"y": 682,
+"width": 333,
+"height": 34,
+"text": "Nilai barcode disimpan hanya setelah kamu memilih Simpan.",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 11,
+"fontWeight": 500,
+"fill": "#A7A9BE"
+}
+}
+},
+{
+"command": "node.create",
+"as": "scanresult glow teal",
+"params": {
+"type": "ellipse",
+"name": "scanresult glow teal",
+"parent": {
+"$ref": "scanresult"
+},
+"x": 56,
+"y": 704,
+"width": 148,
+"height": 138,
+"props": {
+"fill": "#27D7C4",
+"opacity": 0.34
+}
+}
+},
+{
+"command": "node.create",
+"as": "scanresult glow violet",
+"params": {
+"type": "ellipse",
+"name": "scanresult glow violet",
+"parent": {
+"$ref": "scanresult"
+},
+"x": 230,
+"y": 704,
+"width": 148,
+"height": 138,
+"props": {
+"fill": "#836BFF",
+"opacity": 0.3
+}
+}
+},
+{
+"command": "node.create",
+"as": "scanresult glass nav",
+"params": {
+"type": "rectangle",
+"name": "scanresult glass nav",
+"parent": {
+"$ref": "scanresult"
+},
+"x": 24,
+"y": 750,
+"width": 345,
+"height": 62,
+"props": {
+"fill": "#A6B9D8",
+"cornerRadius": 22,
+"stroke": "#D7E7FF",
+"strokeWeight": 1.2,
+"opacity": 0.38
+}
+}
+},
+{
+"command": "effect.add",
+"params": {
+"ids": [
+{
+"$ref": "scanresult glass nav"
+}
+],
+"type": "glass"
+}
+},
+{
+"command": "node.create",
+"as": "scanresult nav cards",
+"params": {
+"type": "text",
+"name": "scanresult nav cards",
+"parent": {
+"$ref": "scanresult"
+},
+"x": 43,
+"y": 769,
+"width": 83,
+"height": 22,
+"text": "▰  Kartu",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 12,
+"fontWeight": 600,
+"fill": "#C3C5D4"
+}
+}
+},
+{
+"command": "node.create",
+"as": "scanresult nav scan",
+"params": {
+"type": "text",
+"name": "scanresult nav scan",
+"parent": {
+"$ref": "scanresult"
+},
+"x": 149,
+"y": 769,
+"width": 92,
+"height": 22,
+"text": "⌗  Pindai",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 12,
+"fontWeight": 700,
+"fill": "#A7F3E7"
+}
+}
+},
+{
+"command": "node.create",
+"as": "scanresult nav privacy",
+"params": {
+"type": "text",
+"name": "scanresult nav privacy",
+"parent": {
+"$ref": "scanresult"
+},
+"x": 263,
+"y": 769,
+"width": 88,
+"height": 22,
+"text": "⚙  Lainnya",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 12,
+"fontWeight": 600,
+"fill": "#C3C5D4"
+}
+}
+},
+{
+"command": "node.create",
+"as": "scanresult gesture bar",
+"params": {
+"type": "rectangle",
+"name": "scanresult gesture bar",
+"parent": {
+"$ref": "scanresult"
+},
+"x": 144,
+"y": 834,
+"width": 105,
+"height": 4,
+"props": {
+"fill": "#E7E8F0",
+"cornerRadius": 3,
+"stroke": "#E7E8F0",
+"strokeWeight": 1
+}
+}
+},
+{
+"command": "node.create",
+"as": "delete status",
+"params": {
+"type": "text",
+"name": "delete status",
+"parent": {
+"$ref": "delete"
+},
+"x": 24,
+"y": 13,
+"width": 345,
+"height": 27,
+"text": "9:41",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 13,
+"fontWeight": 700,
+"fill": "#F4F5FF"
+}
+}
+},
+{
+"command": "node.create",
+"as": "delete icons",
+"params": {
+"type": "text",
+"name": "delete icons",
+"parent": {
+"$ref": "delete"
+},
+"x": 285,
+"y": 13,
+"width": 84,
+"height": 27,
+"text": "●  ▮▮  ▰",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 11,
+"fontWeight": 700,
+"fill": "#F4F5FF"
+}
+}
+},
+{
+"command": "node.create",
+"as": "delete back",
+"params": {
+"type": "text",
+"name": "delete back",
+"parent": {
+"$ref": "delete"
+},
+"x": 24,
+"y": 55,
+"width": 345,
+"height": 27,
+"text": "‹   Edit kartu",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 14,
+"fontWeight": 600,
+"fill": "#D8DBEA"
+}
+}
+},
+{
+"command": "node.create",
+"as": "delete eyebrow",
+"params": {
+"type": "text",
+"name": "delete eyebrow",
+"parent": {
+"$ref": "delete"
+},
+"x": 24,
+"y": 228,
+"width": 345,
+"height": 27,
+"text": "TINDAKAN DESTRUKTIF",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 11,
+"fontWeight": 700,
+"fill": "#FFB4AE"
+}
+}
+},
+{
+"command": "node.create",
+"as": "delete title",
+"params": {
+"type": "text",
+"name": "delete title",
+"parent": {
+"$ref": "delete"
+},
+"x": 24,
+"y": 264,
+"width": 345,
+"height": 27,
+"text": "Hapus kartu?",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 29,
+"fontWeight": 700,
+"fill": "#F4F5FF"
+}
+}
+},
+{
+"command": "node.create",
+"as": "delete intro",
+"params": {
+"type": "text",
+"name": "delete intro",
+"parent": {
+"$ref": "delete"
+},
+"x": 24,
+"y": 322,
+"width": 345,
+"height": 40,
+"text": "Kartu ini akan dihapus dari dompet aplikasi.",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 14,
+"fontWeight": 500,
+"fill": "#C3C6D5"
+}
+}
+},
+{
+"command": "node.create",
+"as": "delete card summary",
+"params": {
+"type": "rectangle",
+"name": "delete card summary",
+"parent": {
+"$ref": "delete"
+},
+"x": 24,
+"y": 393,
+"width": 345,
+"height": 80,
+"props": {
+"fill": "#171B2B",
+"cornerRadius": 18,
+"stroke": "#34394F",
+"strokeWeight": 1
+}
+}
+},
+{
+"command": "node.create",
+"as": "delete card tile",
+"params": {
+"type": "rectangle",
+"name": "delete card tile",
+"parent": {
+"$ref": "delete"
+},
+"x": 41,
+"y": 410,
+"width": 46,
+"height": 46,
+"props": {
+"fill": "#294D52",
+"cornerRadius": 14
+}
+}
+},
+{
+"command": "node.create",
+"as": "delete card monogram",
+"params": {
+"type": "text",
+"name": "delete card monogram",
+"parent": {
+"$ref": "delete"
+},
+"x": 41,
+"y": 421,
+"width": 46,
+"height": 24,
+"text": "K",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 18,
+"fontWeight": 700,
+"fill": "#E5F8F4"
+}
+}
+},
+{
+"command": "node.create",
+"as": "delete card name",
+"params": {
+"type": "text",
+"name": "delete card name",
+"parent": {
+"$ref": "delete"
+},
+"x": 101,
+"y": 407,
+"width": 230,
+"height": 22,
+"text": "Kopi Sore",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 14,
+"fontWeight": 700,
+"fill": "#F4F5FF"
+}
+}
+},
+{
+"command": "node.create",
+"as": "delete card type",
+"params": {
+"type": "text",
+"name": "delete card type",
+"parent": {
+"$ref": "delete"
+},
+"x": 101,
+"y": 434,
+"width": 230,
+"height": 18,
+"text": "Kartu loyalitas  ·  Barcode",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 11,
+"fontWeight": 500,
+"fill": "#B8BACC"
+}
+}
+},
+{
+"command": "node.create",
+"as": "delete warning",
+"params": {
+"type": "rectangle",
+"name": "delete warning",
+"parent": {
+"$ref": "delete"
+},
+"x": 24,
+"y": 498,
+"width": 345,
+"height": 65,
+"props": {
+"fill": "#302622",
+"cornerRadius": 16,
+"stroke": "#5E4C3C",
+"strokeWeight": 1
+}
+}
+},
+{
+"command": "node.create",
+"as": "delete warning copy",
+"params": {
+"type": "text",
+"name": "delete warning copy",
+"parent": {
+"$ref": "delete"
+},
+"x": 42,
+"y": 513,
+"width": 309,
+"height": 39,
+"text": "Aksi ini menghapus data kartu lokal dan tidak bisa dibatalkan.",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 11,
+"fontWeight": 600,
+"fill": "#F2DDC7"
+}
+}
+},
+{
+"command": "node.create",
+"as": "delete confirm button",
+"params": {
+"type": "rectangle",
+"name": "delete confirm button",
+"parent": {
+"$ref": "delete"
+},
+"x": 24,
+"y": 588,
+"width": 345,
+"height": 54,
+"props": {
+"fill": "#9C414B",
+"cornerRadius": 17,
+"stroke": "#9C414B",
+"strokeWeight": 1
+}
+}
+},
+{
+"command": "node.create",
+"as": "delete confirm label",
+"params": {
+"type": "text",
+"name": "delete confirm label",
+"parent": {
+"$ref": "delete"
+},
+"x": 42,
+"y": 604,
+"width": 309,
+"height": 24,
+"text": "Hapus kartu",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 14,
+"fontWeight": 700,
+"fill": "#FFFFFF"
+}
+}
+},
+{
+"command": "node.create",
+"as": "delete cancel button",
+"params": {
+"type": "rectangle",
+"name": "delete cancel button",
+"parent": {
+"$ref": "delete"
+},
+"x": 24,
+"y": 655,
+"width": 345,
+"height": 52,
+"props": {
+"fill": "#202636",
+"cornerRadius": 16,
+"stroke": "#454A5E",
+"strokeWeight": 1
+}
+}
+},
+{
+"command": "node.create",
+"as": "delete cancel label",
+"params": {
+"type": "text",
+"name": "delete cancel label",
+"parent": {
+"$ref": "delete"
+},
+"x": 42,
+"y": 670,
+"width": 309,
+"height": 24,
+"text": "Pertahankan kartu",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 13,
+"fontWeight": 600,
+"fill": "#E1E4F0"
+}
+}
+},
+{
+"command": "node.create",
+"as": "delete glow teal",
+"params": {
+"type": "ellipse",
+"name": "delete glow teal",
+"parent": {
+"$ref": "delete"
+},
+"x": 56,
+"y": 704,
+"width": 148,
+"height": 138,
+"props": {
+"fill": "#27D7C4",
+"opacity": 0.34
+}
+}
+},
+{
+"command": "node.create",
+"as": "delete glow violet",
+"params": {
+"type": "ellipse",
+"name": "delete glow violet",
+"parent": {
+"$ref": "delete"
+},
+"x": 230,
+"y": 704,
+"width": 148,
+"height": 138,
+"props": {
+"fill": "#836BFF",
+"opacity": 0.3
+}
+}
+},
+{
+"command": "node.create",
+"as": "delete glass nav",
+"params": {
+"type": "rectangle",
+"name": "delete glass nav",
+"parent": {
+"$ref": "delete"
+},
+"x": 24,
+"y": 750,
+"width": 345,
+"height": 62,
+"props": {
+"fill": "#A6B9D8",
+"cornerRadius": 22,
+"stroke": "#D7E7FF",
+"strokeWeight": 1.2,
+"opacity": 0.38
+}
+}
+},
+{
+"command": "effect.add",
+"params": {
+"ids": [
+{
+"$ref": "delete glass nav"
+}
+],
+"type": "glass"
+}
+},
+{
+"command": "node.create",
+"as": "delete nav cards",
+"params": {
+"type": "text",
+"name": "delete nav cards",
+"parent": {
+"$ref": "delete"
+},
+"x": 43,
+"y": 769,
+"width": 83,
+"height": 22,
+"text": "▰  Kartu",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 12,
+"fontWeight": 700,
+"fill": "#A7F3E7"
+}
+}
+},
+{
+"command": "node.create",
+"as": "delete nav scan",
+"params": {
+"type": "text",
+"name": "delete nav scan",
+"parent": {
+"$ref": "delete"
+},
+"x": 149,
+"y": 769,
+"width": 92,
+"height": 22,
+"text": "⌗  Pindai",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 12,
+"fontWeight": 600,
+"fill": "#C3C5D4"
+}
+}
+},
+{
+"command": "node.create",
+"as": "delete nav privacy",
+"params": {
+"type": "text",
+"name": "delete nav privacy",
+"parent": {
+"$ref": "delete"
+},
+"x": 263,
+"y": 769,
+"width": 88,
+"height": 22,
+"text": "⚙  Lainnya",
+"props": {
+"fontFamily": "DejaVu Sans",
+"fontSize": 12,
+"fontWeight": 600,
+"fill": "#C3C5D4"
+}
+}
+},
+{
+"command": "node.create",
+"as": "delete gesture bar",
+"params": {
+"type": "rectangle",
+"name": "delete gesture bar",
+"parent": {
+"$ref": "delete"
+},
+"x": 144,
+"y": 834,
+"width": 105,
+"height": 4,
+"props": {
+"fill": "#E7E8F0",
+"cornerRadius": 3,
+"stroke": "#E7E8F0",
+"strokeWeight": 1
+}
+}
+},
+{
+"command": "proto.flow.add",
+"params": {
+"start": {
+"$ref": "wallet"
+},
+"name": "Prism Folio — Xiaomi 15"
+}
+},
+{
+"command": "proto.interaction.add",
+"params": {
+"id": {
+"$ref": "wallet add button"
+},
+"dest": {
+"$ref": "add"
+}
+}
+},
+{
+"command": "proto.interaction.add",
+"params": {
+"id": {
+"$ref": "wallet hero"
+},
+"dest": {
+"$ref": "detail"
+}
+}
+},
+{
+"command": "proto.interaction.add",
+"params": {
+"id": {
+"$ref": "wallet row one"
+},
+"dest": {
+"$ref": "detail"
+}
+}
+},
+{
+"command": "proto.interaction.add",
+"params": {
+"id": {
+"$ref": "wallet nav privacy"
+},
+"dest": {
+"$ref": "nfc"
+}
+}
+},
+{
+"command": "proto.interaction.add",
+"params": {
+"id": {
+"$ref": "wallet nav scan"
+},
+"dest": {
+"$ref": "add"
+}
+}
+},
+{
+"command": "proto.interaction.add",
+"params": {
+"id": {
+"$ref": "detail back"
+},
+"dest": {
+"$ref": "wallet"
+}
+}
+},
+{
+"command": "proto.interaction.add",
+"params": {
+"id": {
+"$ref": "detail nav cards"
+},
+"dest": {
+"$ref": "wallet"
+}
+}
+},
+{
+"command": "proto.interaction.add",
+"params": {
+"id": {
+"$ref": "detail nav privacy"
+},
+"dest": {
+"$ref": "nfc"
+}
+}
+},
+{
+"command": "proto.interaction.add",
+"params": {
+"id": {
+"$ref": "add back"
+},
+"dest": {
+"$ref": "wallet"
+}
+}
+},
+{
+"command": "proto.interaction.add",
+"params": {
+"id": {
+"$ref": "add nav cards"
+},
+"dest": {
+"$ref": "wallet"
+}
+}
+},
+{
+"command": "proto.interaction.add",
+"params": {
+"id": {
+"$ref": "add nav privacy"
+},
+"dest": {
+"$ref": "nfc"
+}
+}
+},
+{
+"command": "proto.interaction.add",
+"params": {
+"id": {
+"$ref": "nfc back"
+},
+"dest": {
+"$ref": "wallet"
+}
+}
+},
+{
+"command": "proto.interaction.add",
+"params": {
+"id": {
+"$ref": "nfc nav cards"
+},
+"dest": {
+"$ref": "wallet"
+}
+}
+},
+{
+"command": "proto.interaction.add",
+"params": {
+"id": {
+"$ref": "nfc nav scan"
+},
+"dest": {
+"$ref": "add"
+}
+}
+},
+{
+"command": "proto.settings",
+"params": {
+"device": "Custom size",
+"width": 393,
+"height": 852,
+"background": "#070913"
+}
+},
+{
+"command": "file.saveAs",
+"params": {
+"path": "/home/friendly/Project/cardVault/docs/design/figcraft/cardvault-prism-folio.figcraft"
+}
+},
+{
+"command": "proto.interaction.add",
+"params": {
+"id": {
+"$ref": "wallet profile"
+},
+"dest": {
+"$ref": "providers"
+}
+}
+},
+{
+"command": "proto.interaction.add",
+"params": {
+"id": {
+"$ref": "wallet nav scan"
+},
+"dest": {
+"$ref": "scan"
+}
+}
+},
+{
+"command": "proto.interaction.add",
+"params": {
+"id": {
+"$ref": "scan manual button"
+},
+"dest": {
+"$ref": "add"
+}
+}
+},
+{
+"command": "proto.interaction.add",
+"params": {
+"id": {
+"$ref": "scan nav cards"
+},
+"dest": {
+"$ref": "wallet"
+}
+}
+},
+{
+"command": "proto.interaction.add",
+"params": {
+"id": {
+"$ref": "scan nav privacy"
+},
+"dest": {
+"$ref": "nfc"
+}
+}
+},
+{
+"command": "proto.interaction.add",
+"params": {
+"id": {
+"$ref": "providers back"
+},
+"dest": {
+"$ref": "nfc"
+}
+}
+},
+{
+"command": "proto.interaction.add",
+"params": {
+"id": {
+"$ref": "providers nav cards"
+},
+"dest": {
+"$ref": "wallet"
+}
+}
+},
+{
+"command": "proto.interaction.add",
+"params": {
+"id": {
+"$ref": "providers nav scan"
+},
+"dest": {
+"$ref": "scan"
+}
+}
+},
+{
+"command": "proto.interaction.add",
+"params": {
+"id": {
+"$ref": "providers nav privacy"
+},
+"dest": {
+"$ref": "nfc"
+}
+}
+},
+{
+"command": "proto.interaction.add",
+"params": {
+"id": {
+"$ref": "nfc providers shortcut"
+},
+"dest": {
+"$ref": "providers"
+}
+}
+},
+{
+"command": "proto.interaction.add",
+"params": {
+"id": {
+"$ref": "nfc backup shortcut"
+},
+"dest": {
+"$ref": "backup"
+}
+}
+},
+{
+"command": "proto.interaction.add",
+"params": {
+"id": {
+"$ref": "backup back"
+},
+"dest": {
+"$ref": "nfc"
+}
+}
+},
+{
+"command": "proto.interaction.add",
+"params": {
+"id": {
+"$ref": "backup nav cards"
+},
+"dest": {
+"$ref": "wallet"
+}
+}
+},
+{
+"command": "proto.interaction.add",
+"params": {
+"id": {
+"$ref": "backup nav scan"
+},
+"dest": {
+"$ref": "scan"
+}
+}
+},
+{
+"command": "proto.interaction.add",
+"params": {
+"id": {
+"$ref": "backup nav privacy"
+},
+"dest": {
+"$ref": "nfc"
+}
+}
+},
+{
+"command": "proto.interaction.add",
+"params": {
+"id": {
+"$ref": "backup export button"
+},
+"dest": {
+"$ref": "backup"
+}
+}
+},
+{
+"command": "proto.interaction.add",
+"params": {
+"id": {
+"$ref": "backup import button"
+},
+"dest": {
+"$ref": "backup"
+}
+}
+},
+{
+"command": "proto.interaction.add",
+"params": {
+"id": {
+"$ref": "empty add button"
+},
+"dest": {
+"$ref": "add"
+}
+}
+},
+{
+"command": "proto.interaction.add",
+"params": {
+"id": {
+"$ref": "empty scan button"
+},
+"dest": {
+"$ref": "scanready"
+}
+}
+},
+{
+"command": "proto.interaction.add",
+"params": {
+"id": {
+"$ref": "edit back"
+},
+"dest": {
+"$ref": "detail"
+}
+}
+},
+{
+"command": "proto.interaction.add",
+"params": {
+"id": {
+"$ref": "edit save"
+},
+"dest": {
+"$ref": "detail"
+}
+}
+},
+{
+"command": "proto.interaction.add",
+"params": {
+"id": {
+"$ref": "edit delete"
+},
+"dest": {
+"$ref": "wallet"
+}
+}
+},
+{
+"command": "proto.interaction.add",
+"params": {
+"id": {
+"$ref": "providers back"
+},
+"dest": {
+"$ref": "nfc"
+}
+}
+},
+{
+"command": "proto.interaction.add",
+"params": {
+"id": {
+"$ref": "providers add"
+},
+"dest": {
+"$ref": "providerform"
+}
+}
+},
+{
+"command": "proto.interaction.add",
+"params": {
+"id": {
+"$ref": "provider save"
+},
+"dest": {
+"$ref": "providers"
+}
+}
+},
+{
+"command": "proto.interaction.add",
+"params": {
+"id": {
+"$ref": "backup back"
+},
+"dest": {
+"$ref": "backup"
+}
+}
+},
+{
+"command": "proto.interaction.add",
+"params": {
+"id": {
+"$ref": "backup import button"
+},
+"dest": {
+"$ref": "restore"
+}
+}
+},
+{
+"command": "proto.interaction.add",
+"params": {
+"id": {
+"$ref": "restore confirm"
+},
+"dest": {
+"$ref": "wallet"
+}
+}
+},
+{
+"command": "proto.interaction.add",
+"params": {
+"id": {
+"$ref": "restore cancel"
+},
+"dest": {
+"$ref": "backup"
+}
+}
+},
+{
+"command": "proto.interaction.add",
+"params": {
+"id": {
+"$ref": "scan camera prompt"
+},
+"dest": {
+"$ref": "scanready"
+}
+}
+},
+{
+"command": "proto.interaction.add",
+"params": {
+"id": {
+"$ref": "scan start camera"
+},
+"dest": {
+"$ref": "scan"
+}
+}
+},
+{
+"command": "proto.interaction.add",
+"params": {
+"id": {
+"$ref": "scanready back"
+},
+"dest": {
+"$ref": "scan"
+}
+}
+},
+{
+"command": "proto.interaction.add",
+"params": {
+"id": {
+"$ref": "scanready nav cards"
+},
+"dest": {
+"$ref": "wallet"
+}
+}
+},
+{
+"command": "proto.interaction.add",
+"params": {
+"id": {
+"$ref": "scanready nav privacy"
+},
+"dest": {
+"$ref": "nfc"
+}
+}
+},
+{
+"command": "proto.interaction.add",
+"params": {
+"id": {
+"$ref": "edit nav cards"
+},
+"dest": {
+"$ref": "wallet"
+}
+}
+},
+{
+"command": "proto.interaction.add",
+"params": {
+"id": {
+"$ref": "edit nav scan"
+},
+"dest": {
+"$ref": "scan"
+}
+}
+},
+{
+"command": "proto.interaction.add",
+"params": {
+"id": {
+"$ref": "edit nav privacy"
+},
+"dest": {
+"$ref": "nfc"
+}
+}
+},
+{
+"command": "proto.interaction.add",
+"params": {
+"id": {
+"$ref": "providerform back"
+},
+"dest": {
+"$ref": "providers"
+}
+}
+},
+{
+"command": "proto.interaction.add",
+"params": {
+"id": {
+"$ref": "providerform nav cards"
+},
+"dest": {
+"$ref": "wallet"
+}
+}
+},
+{
+"command": "proto.interaction.add",
+"params": {
+"id": {
+"$ref": "providerform nav scan"
+},
+"dest": {
+"$ref": "scan"
+}
+}
+},
+{
+"command": "proto.interaction.add",
+"params": {
+"id": {
+"$ref": "providerform nav privacy"
+},
+"dest": {
+"$ref": "nfc"
+}
+}
+},
+{
+"command": "proto.interaction.add",
+"params": {
+"id": {
+"$ref": "restore nav cards"
+},
+"dest": {
+"$ref": "wallet"
+}
+}
+},
+{
+"command": "proto.interaction.add",
+"params": {
+"id": {
+"$ref": "restore nav scan"
+},
+"dest": {
+"$ref": "scan"
+}
+}
+},
+{
+"command": "proto.interaction.add",
+"params": {
+"id": {
+"$ref": "restore nav privacy"
+},
+"dest": {
+"$ref": "nfc"
+}
+}
+},
+{
+"command": "proto.interaction.add",
+"params": {
+"id": {
+"$ref": "empty nav cards"
+},
+"dest": {
+"$ref": "wallet"
+}
+}
+},
+{
+"command": "proto.interaction.add",
+"params": {
+"id": {
+"$ref": "empty nav scan"
+},
+"dest": {
+"$ref": "scan"
+}
+}
+},
+{
+"command": "proto.interaction.add",
+"params": {
+"id": {
+"$ref": "empty nav privacy"
+},
+"dest": {
+"$ref": "nfc"
+}
+}
+},
+{
+"command": "proto.interaction.add",
+"params": {
+"id": {
+"$ref": "scan start camera"
+},
+"dest": {
+"$ref": "scan"
+}
+}
+},
+{
+"command": "proto.interaction.add",
+"params": {
+"id": {
+"$ref": "scan start camera"
+},
+"dest": {
+"$ref": "scan"
+}
+}
+},
+{
+"command": "proto.interaction.add",
+"params": {
+"id": {
+"$ref": "scan manual button"
+},
+"dest": {
+"$ref": "add"
+}
+}
+},
+{
+"command": "proto.interaction.add",
+"params": {
+"id": {
+"$ref": "scanresult save button"
+},
+"dest": {
+"$ref": "detail"
+}
+}
+},
+{
+"command": "proto.interaction.add",
+"params": {
+"id": {
+"$ref": "scanresult retry"
+},
+"dest": {
+"$ref": "scanready"
+}
+}
+},
+{
+"command": "proto.interaction.add",
+"params": {
+"id": {
+"$ref": "scanresult back"
+},
+"dest": {
+"$ref": "scanready"
+}
+}
+},
+{
+"command": "proto.interaction.add",
+"params": {
+"id": {
+"$ref": "edit delete"
+},
+"dest": {
+"$ref": "delete"
+}
+}
+},
+{
+"command": "proto.interaction.add",
+"params": {
+"id": {
+"$ref": "delete confirm button"
+},
+"dest": {
+"$ref": "wallet"
+}
+}
+},
+{
+"command": "proto.interaction.add",
+"params": {
+"id": {
+"$ref": "delete cancel button"
+},
+"dest": {
+"$ref": "detail"
+}
+}
+},
+{
+"command": "proto.interaction.add",
+"params": {
+"id": {
+"$ref": "delete back"
+},
+"dest": {
+"$ref": "detail"
+}
+}
+},
+{
+"command": "proto.interaction.add",
+"params": {
+"id": {
+"$ref": "delete nav scan"
+},
+"dest": {
+"$ref": "scan"
+}
+}
+},
+{
+"command": "proto.interaction.add",
+"params": {
+"id": {
+"$ref": "delete nav privacy"
+},
+"dest": {
+"$ref": "nfc"
+}
+}
+}
+]

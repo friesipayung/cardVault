@@ -64,42 +64,6 @@
 {
 "command": "node.create",
 "params": {
-"type": "ellipse",
-"name": "wallet aurora teal",
-"parent": {
-"$ref": "wallet"
-},
-"x": 178,
-"y": 62,
-"width": 258,
-"height": 258,
-"props": {
-"fill": "#123D49",
-"opacity": 0.12
-}
-}
-},
-{
-"command": "node.create",
-"params": {
-"type": "ellipse",
-"name": "wallet aurora violet",
-"parent": {
-"$ref": "wallet"
-},
-"x": -130,
-"y": 325,
-"width": 238,
-"height": 238,
-"props": {
-"fill": "#31244D",
-"opacity": 0.12
-}
-}
-},
-{
-"command": "node.create",
-"params": {
 "type": "text",
 "name": "wallet status",
 "parent": {
@@ -253,60 +217,6 @@
 }
 ],
 "cornerRadius": 24
-}
-}
-},
-{
-"command": "node.create",
-"params": {
-"type": "ellipse",
-"name": "wallet hero sheen",
-"parent": {
-"$ref": "wallet"
-},
-"x": 250,
-"y": 220,
-"width": 190,
-"height": 190,
-"props": {
-"fill": "#73F5E2",
-"opacity": 0.12
-}
-}
-},
-{
-"command": "node.create",
-"params": {
-"type": "ellipse",
-"name": "wallet card seal outer",
-"parent": {
-"$ref": "wallet"
-},
-"x": 300,
-"y": 250,
-"width": 42,
-"height": 42,
-"props": {
-"fill": "#DBFFF6",
-"opacity": 0.86
-}
-}
-},
-{
-"command": "node.create",
-"params": {
-"type": "ellipse",
-"name": "wallet card seal inner",
-"parent": {
-"$ref": "wallet"
-},
-"x": 314,
-"y": 250,
-"width": 42,
-"height": 42,
-"props": {
-"fill": "#2F6270",
-"opacity": 0.85
 }
 }
 },
@@ -710,44 +620,6 @@
 },
 {
 "command": "node.create",
-"as": "wallet glow teal",
-"params": {
-"type": "ellipse",
-"name": "wallet glow teal",
-"parent": {
-"$ref": "wallet"
-},
-"x": 56,
-"y": 704,
-"width": 148,
-"height": 138,
-"props": {
-"fill": "#27D7C4",
-"opacity": 0.34
-}
-}
-},
-{
-"command": "node.create",
-"as": "wallet glow violet",
-"params": {
-"type": "ellipse",
-"name": "wallet glow violet",
-"parent": {
-"$ref": "wallet"
-},
-"x": 230,
-"y": 704,
-"width": 148,
-"height": 138,
-"props": {
-"fill": "#836BFF",
-"opacity": 0.3
-}
-}
-},
-{
-"command": "node.create",
 "as": "wallet glass nav",
 "params": {
 "type": "rectangle",
@@ -760,11 +632,31 @@
 "width": 345,
 "height": 62,
 "props": {
-"fill": "#A6B9D8",
-"opacity": 0.38,
+"fill": "#CBD5E8",
+"opacity": 0.14,
 "cornerRadius": 22,
-"stroke": "#D7E7FF",
-"strokeWeight": 1.2
+"stroke": "#FFFFFF",
+"strokeWeight": 1.1
+}
+}
+},
+{
+"command": "node.create",
+"as": "wallet glass rim",
+"params": {
+"type": "rectangle",
+"name": "wallet glass rim",
+"parent": {
+"$ref": "wallet"
+},
+"x": 38,
+"y": 752,
+"width": 317,
+"height": 1,
+"props": {
+"fill": "#F6FAFF",
+"opacity": 0.34,
+"cornerRadius": 1
 }
 }
 },
@@ -862,24 +754,6 @@
 "props": {
 "fill": "#E7E8F0",
 "cornerRadius": 3
-}
-}
-},
-{
-"command": "node.create",
-"params": {
-"type": "ellipse",
-"name": "detail aurora",
-"parent": {
-"$ref": "detail"
-},
-"x": 222,
-"y": 131,
-"width": 223,
-"height": 223,
-"props": {
-"fill": "#164D55",
-"opacity": 0.1
 }
 }
 },
@@ -1016,24 +890,6 @@
 }
 ],
 "cornerRadius": 24
-}
-}
-},
-{
-"command": "node.create",
-"params": {
-"type": "ellipse",
-"name": "detail hero orb",
-"parent": {
-"$ref": "detail"
-},
-"x": 274,
-"y": 193,
-"width": 131,
-"height": 131,
-"props": {
-"fill": "#98F6E7",
-"opacity": 0.14
 }
 }
 },
@@ -1303,44 +1159,6 @@
 },
 {
 "command": "node.create",
-"as": "detail glow teal",
-"params": {
-"type": "ellipse",
-"name": "detail glow teal",
-"parent": {
-"$ref": "detail"
-},
-"x": 56,
-"y": 704,
-"width": 148,
-"height": 138,
-"props": {
-"fill": "#27D7C4",
-"opacity": 0.34
-}
-}
-},
-{
-"command": "node.create",
-"as": "detail glow violet",
-"params": {
-"type": "ellipse",
-"name": "detail glow violet",
-"parent": {
-"$ref": "detail"
-},
-"x": 230,
-"y": 704,
-"width": 148,
-"height": 138,
-"props": {
-"fill": "#836BFF",
-"opacity": 0.3
-}
-}
-},
-{
-"command": "node.create",
 "as": "detail glass nav",
 "params": {
 "type": "rectangle",
@@ -1353,11 +1171,31 @@
 "width": 345,
 "height": 62,
 "props": {
-"fill": "#A6B9D8",
-"opacity": 0.38,
+"fill": "#CBD5E8",
+"opacity": 0.14,
 "cornerRadius": 22,
-"stroke": "#D7E7FF",
-"strokeWeight": 1.2
+"stroke": "#FFFFFF",
+"strokeWeight": 1.1
+}
+}
+},
+{
+"command": "node.create",
+"as": "detail glass rim",
+"params": {
+"type": "rectangle",
+"name": "detail glass rim",
+"parent": {
+"$ref": "detail"
+},
+"x": 38,
+"y": 752,
+"width": 317,
+"height": 1,
+"props": {
+"fill": "#F6FAFF",
+"opacity": 0.34,
+"cornerRadius": 1
 }
 }
 },
@@ -1455,24 +1293,6 @@
 "props": {
 "fill": "#E7E8F0",
 "cornerRadius": 3
-}
-}
-},
-{
-"command": "node.create",
-"params": {
-"type": "ellipse",
-"name": "add aurora",
-"parent": {
-"$ref": "add"
-},
-"x": -91,
-"y": 198,
-"width": 230,
-"height": 230,
-"props": {
-"fill": "#163D50",
-"opacity": 0.1
 }
 }
 },
@@ -1957,44 +1777,6 @@
 },
 {
 "command": "node.create",
-"as": "add glow teal",
-"params": {
-"type": "ellipse",
-"name": "add glow teal",
-"parent": {
-"$ref": "add"
-},
-"x": 56,
-"y": 704,
-"width": 148,
-"height": 138,
-"props": {
-"fill": "#27D7C4",
-"opacity": 0.34
-}
-}
-},
-{
-"command": "node.create",
-"as": "add glow violet",
-"params": {
-"type": "ellipse",
-"name": "add glow violet",
-"parent": {
-"$ref": "add"
-},
-"x": 230,
-"y": 704,
-"width": 148,
-"height": 138,
-"props": {
-"fill": "#836BFF",
-"opacity": 0.3
-}
-}
-},
-{
-"command": "node.create",
 "as": "add glass nav",
 "params": {
 "type": "rectangle",
@@ -2007,11 +1789,31 @@
 "width": 345,
 "height": 62,
 "props": {
-"fill": "#A6B9D8",
-"opacity": 0.38,
+"fill": "#CBD5E8",
+"opacity": 0.14,
 "cornerRadius": 22,
-"stroke": "#D7E7FF",
-"strokeWeight": 1.2
+"stroke": "#FFFFFF",
+"strokeWeight": 1.1
+}
+}
+},
+{
+"command": "node.create",
+"as": "add glass rim",
+"params": {
+"type": "rectangle",
+"name": "add glass rim",
+"parent": {
+"$ref": "add"
+},
+"x": 38,
+"y": 752,
+"width": 317,
+"height": 1,
+"props": {
+"fill": "#F6FAFF",
+"opacity": 0.34,
+"cornerRadius": 1
 }
 }
 },
@@ -2109,24 +1911,6 @@
 "props": {
 "fill": "#E7E8F0",
 "cornerRadius": 3
-}
-}
-},
-{
-"command": "node.create",
-"params": {
-"type": "ellipse",
-"name": "nfc aurora",
-"parent": {
-"$ref": "nfc"
-},
-"x": 80,
-"y": 170,
-"width": 240,
-"height": 240,
-"props": {
-"fill": "#203458",
-"opacity": 0.1
 }
 }
 },
@@ -2528,44 +2312,6 @@
 },
 {
 "command": "node.create",
-"as": "nfc glow teal",
-"params": {
-"type": "ellipse",
-"name": "nfc glow teal",
-"parent": {
-"$ref": "nfc"
-},
-"x": 56,
-"y": 704,
-"width": 148,
-"height": 138,
-"props": {
-"fill": "#27D7C4",
-"opacity": 0.34
-}
-}
-},
-{
-"command": "node.create",
-"as": "nfc glow violet",
-"params": {
-"type": "ellipse",
-"name": "nfc glow violet",
-"parent": {
-"$ref": "nfc"
-},
-"x": 230,
-"y": 704,
-"width": 148,
-"height": 138,
-"props": {
-"fill": "#836BFF",
-"opacity": 0.3
-}
-}
-},
-{
-"command": "node.create",
 "as": "nfc glass nav",
 "params": {
 "type": "rectangle",
@@ -2578,11 +2324,31 @@
 "width": 345,
 "height": 62,
 "props": {
-"fill": "#A6B9D8",
-"opacity": 0.38,
+"fill": "#CBD5E8",
+"opacity": 0.14,
 "cornerRadius": 22,
-"stroke": "#D7E7FF",
-"strokeWeight": 1.2
+"stroke": "#FFFFFF",
+"strokeWeight": 1.1
+}
+}
+},
+{
+"command": "node.create",
+"as": "nfc glass rim",
+"params": {
+"type": "rectangle",
+"name": "nfc glass rim",
+"parent": {
+"$ref": "nfc"
+},
+"x": 38,
+"y": 752,
+"width": 317,
+"height": 1,
+"props": {
+"fill": "#F6FAFF",
+"opacity": 0.34,
+"cornerRadius": 1
 }
 }
 },
@@ -3033,44 +2799,6 @@
 },
 {
 "command": "node.create",
-"as": "scan glow teal",
-"params": {
-"type": "ellipse",
-"name": "scan glow teal",
-"parent": {
-"$ref": "scan"
-},
-"x": 56,
-"y": 704,
-"width": 148,
-"height": 138,
-"props": {
-"fill": "#27D7C4",
-"opacity": 0.34
-}
-}
-},
-{
-"command": "node.create",
-"as": "scan glow violet",
-"params": {
-"type": "ellipse",
-"name": "scan glow violet",
-"parent": {
-"$ref": "scan"
-},
-"x": 230,
-"y": 704,
-"width": 148,
-"height": 138,
-"props": {
-"fill": "#836BFF",
-"opacity": 0.3
-}
-}
-},
-{
-"command": "node.create",
 "as": "scan glass nav",
 "params": {
 "type": "rectangle",
@@ -3083,11 +2811,31 @@
 "width": 345,
 "height": 62,
 "props": {
-"fill": "#A6B9D8",
+"fill": "#CBD5E8",
 "cornerRadius": 22,
-"stroke": "#D7E7FF",
-"strokeWeight": 1.2,
-"opacity": 0.38
+"stroke": "#FFFFFF",
+"strokeWeight": 1.1,
+"opacity": 0.14
+}
+}
+},
+{
+"command": "node.create",
+"as": "scan glass rim",
+"params": {
+"type": "rectangle",
+"name": "scan glass rim",
+"parent": {
+"$ref": "scan"
+},
+"x": 38,
+"y": 752,
+"width": 317,
+"height": 1,
+"props": {
+"fill": "#F6FAFF",
+"opacity": 0.34,
+"cornerRadius": 1
 }
 }
 },
@@ -3709,44 +3457,6 @@
 },
 {
 "command": "node.create",
-"as": "providers glow teal",
-"params": {
-"type": "ellipse",
-"name": "providers glow teal",
-"parent": {
-"$ref": "providers"
-},
-"x": 56,
-"y": 704,
-"width": 148,
-"height": 138,
-"props": {
-"fill": "#27D7C4",
-"opacity": 0.34
-}
-}
-},
-{
-"command": "node.create",
-"as": "providers glow violet",
-"params": {
-"type": "ellipse",
-"name": "providers glow violet",
-"parent": {
-"$ref": "providers"
-},
-"x": 230,
-"y": 704,
-"width": 148,
-"height": 138,
-"props": {
-"fill": "#836BFF",
-"opacity": 0.3
-}
-}
-},
-{
-"command": "node.create",
 "as": "providers glass nav",
 "params": {
 "type": "rectangle",
@@ -3759,11 +3469,31 @@
 "width": 345,
 "height": 62,
 "props": {
-"fill": "#A6B9D8",
+"fill": "#CBD5E8",
 "cornerRadius": 22,
-"stroke": "#D7E7FF",
-"strokeWeight": 1.2,
-"opacity": 0.38
+"stroke": "#FFFFFF",
+"strokeWeight": 1.1,
+"opacity": 0.14
+}
+}
+},
+{
+"command": "node.create",
+"as": "providers glass rim",
+"params": {
+"type": "rectangle",
+"name": "providers glass rim",
+"parent": {
+"$ref": "providers"
+},
+"x": 38,
+"y": 752,
+"width": 317,
+"height": 1,
+"props": {
+"fill": "#F6FAFF",
+"opacity": 0.34,
+"cornerRadius": 1
 }
 }
 },
@@ -4280,44 +4010,6 @@
 },
 {
 "command": "node.create",
-"as": "backup glow teal",
-"params": {
-"type": "ellipse",
-"name": "backup glow teal",
-"parent": {
-"$ref": "backup"
-},
-"x": 56,
-"y": 704,
-"width": 148,
-"height": 138,
-"props": {
-"fill": "#27D7C4",
-"opacity": 0.34
-}
-}
-},
-{
-"command": "node.create",
-"as": "backup glow violet",
-"params": {
-"type": "ellipse",
-"name": "backup glow violet",
-"parent": {
-"$ref": "backup"
-},
-"x": 230,
-"y": 704,
-"width": 148,
-"height": 138,
-"props": {
-"fill": "#836BFF",
-"opacity": 0.3
-}
-}
-},
-{
-"command": "node.create",
 "as": "backup glass nav",
 "params": {
 "type": "rectangle",
@@ -4330,11 +4022,31 @@
 "width": 345,
 "height": 62,
 "props": {
-"fill": "#A6B9D8",
+"fill": "#CBD5E8",
 "cornerRadius": 22,
-"stroke": "#D7E7FF",
-"strokeWeight": 1.2,
-"opacity": 0.38
+"stroke": "#FFFFFF",
+"strokeWeight": 1.1,
+"opacity": 0.14
+}
+}
+},
+{
+"command": "node.create",
+"as": "backup glass rim",
+"params": {
+"type": "rectangle",
+"name": "backup glass rim",
+"parent": {
+"$ref": "backup"
+},
+"x": 38,
+"y": 752,
+"width": 317,
+"height": 1,
+"props": {
+"fill": "#F6FAFF",
+"opacity": 0.34,
+"cornerRadius": 1
 }
 }
 },
@@ -5433,44 +5145,6 @@
 },
 {
 "command": "node.create",
-"as": "empty glow teal",
-"params": {
-"type": "ellipse",
-"name": "empty glow teal",
-"parent": {
-"$ref": "empty"
-},
-"x": 56,
-"y": 704,
-"width": 148,
-"height": 138,
-"props": {
-"fill": "#27D7C4",
-"opacity": 0.34
-}
-}
-},
-{
-"command": "node.create",
-"as": "empty glow violet",
-"params": {
-"type": "ellipse",
-"name": "empty glow violet",
-"parent": {
-"$ref": "empty"
-},
-"x": 230,
-"y": 704,
-"width": 148,
-"height": 138,
-"props": {
-"fill": "#836BFF",
-"opacity": 0.3
-}
-}
-},
-{
-"command": "node.create",
 "as": "empty glass nav",
 "params": {
 "type": "rectangle",
@@ -5483,11 +5157,31 @@
 "width": 345,
 "height": 62,
 "props": {
-"fill": "#A6B9D8",
+"fill": "#CBD5E8",
 "cornerRadius": 22,
-"stroke": "#D7E7FF",
-"strokeWeight": 1.2,
-"opacity": 0.38
+"stroke": "#FFFFFF",
+"strokeWeight": 1.1,
+"opacity": 0.14
+}
+}
+},
+{
+"command": "node.create",
+"as": "empty glass rim",
+"params": {
+"type": "rectangle",
+"name": "empty glass rim",
+"parent": {
+"$ref": "empty"
+},
+"x": 38,
+"y": 752,
+"width": 317,
+"height": 1,
+"props": {
+"fill": "#F6FAFF",
+"opacity": 0.34,
+"cornerRadius": 1
 }
 }
 },
@@ -5916,44 +5610,6 @@
 },
 {
 "command": "node.create",
-"as": "edit glow teal",
-"params": {
-"type": "ellipse",
-"name": "edit glow teal",
-"parent": {
-"$ref": "edit"
-},
-"x": 56,
-"y": 704,
-"width": 148,
-"height": 138,
-"props": {
-"fill": "#27D7C4",
-"opacity": 0.34
-}
-}
-},
-{
-"command": "node.create",
-"as": "edit glow violet",
-"params": {
-"type": "ellipse",
-"name": "edit glow violet",
-"parent": {
-"$ref": "edit"
-},
-"x": 230,
-"y": 704,
-"width": 148,
-"height": 138,
-"props": {
-"fill": "#836BFF",
-"opacity": 0.3
-}
-}
-},
-{
-"command": "node.create",
 "as": "edit glass nav",
 "params": {
 "type": "rectangle",
@@ -5966,11 +5622,31 @@
 "width": 345,
 "height": 62,
 "props": {
-"fill": "#A6B9D8",
+"fill": "#CBD5E8",
 "cornerRadius": 22,
-"stroke": "#D7E7FF",
-"strokeWeight": 1.2,
-"opacity": 0.38
+"stroke": "#FFFFFF",
+"strokeWeight": 1.1,
+"opacity": 0.14
+}
+}
+},
+{
+"command": "node.create",
+"as": "edit glass rim",
+"params": {
+"type": "rectangle",
+"name": "edit glass rim",
+"parent": {
+"$ref": "edit"
+},
+"x": 38,
+"y": 752,
+"width": 317,
+"height": 1,
+"props": {
+"fill": "#F6FAFF",
+"opacity": 0.34,
+"cornerRadius": 1
 }
 }
 },
@@ -6334,44 +6010,6 @@
 },
 {
 "command": "node.create",
-"as": "providerform glow teal",
-"params": {
-"type": "ellipse",
-"name": "providerform glow teal",
-"parent": {
-"$ref": "providerform"
-},
-"x": 56,
-"y": 704,
-"width": 148,
-"height": 138,
-"props": {
-"fill": "#27D7C4",
-"opacity": 0.34
-}
-}
-},
-{
-"command": "node.create",
-"as": "providerform glow violet",
-"params": {
-"type": "ellipse",
-"name": "providerform glow violet",
-"parent": {
-"$ref": "providerform"
-},
-"x": 230,
-"y": 704,
-"width": 148,
-"height": 138,
-"props": {
-"fill": "#836BFF",
-"opacity": 0.3
-}
-}
-},
-{
-"command": "node.create",
 "as": "providerform glass nav",
 "params": {
 "type": "rectangle",
@@ -6384,11 +6022,31 @@
 "width": 345,
 "height": 62,
 "props": {
-"fill": "#A6B9D8",
+"fill": "#CBD5E8",
 "cornerRadius": 22,
-"stroke": "#D7E7FF",
-"strokeWeight": 1.2,
-"opacity": 0.38
+"stroke": "#FFFFFF",
+"strokeWeight": 1.1,
+"opacity": 0.14
+}
+}
+},
+{
+"command": "node.create",
+"as": "providerform glass rim",
+"params": {
+"type": "rectangle",
+"name": "providerform glass rim",
+"parent": {
+"$ref": "providerform"
+},
+"x": 38,
+"y": 752,
+"width": 317,
+"height": 1,
+"props": {
+"fill": "#F6FAFF",
+"opacity": 0.34,
+"cornerRadius": 1
 }
 }
 },
@@ -6687,44 +6345,6 @@
 },
 {
 "command": "node.create",
-"as": "restore glow teal",
-"params": {
-"type": "ellipse",
-"name": "restore glow teal",
-"parent": {
-"$ref": "restore"
-},
-"x": 56,
-"y": 704,
-"width": 148,
-"height": 138,
-"props": {
-"fill": "#27D7C4",
-"opacity": 0.34
-}
-}
-},
-{
-"command": "node.create",
-"as": "restore glow violet",
-"params": {
-"type": "ellipse",
-"name": "restore glow violet",
-"parent": {
-"$ref": "restore"
-},
-"x": 230,
-"y": 704,
-"width": 148,
-"height": 138,
-"props": {
-"fill": "#836BFF",
-"opacity": 0.3
-}
-}
-},
-{
-"command": "node.create",
 "as": "restore glass nav",
 "params": {
 "type": "rectangle",
@@ -6737,11 +6357,31 @@
 "width": 345,
 "height": 62,
 "props": {
-"fill": "#A6B9D8",
+"fill": "#CBD5E8",
 "cornerRadius": 22,
-"stroke": "#D7E7FF",
-"strokeWeight": 1.2,
-"opacity": 0.38
+"stroke": "#FFFFFF",
+"strokeWeight": 1.1,
+"opacity": 0.14
+}
+}
+},
+{
+"command": "node.create",
+"as": "restore glass rim",
+"params": {
+"type": "rectangle",
+"name": "restore glass rim",
+"parent": {
+"$ref": "restore"
+},
+"x": 38,
+"y": 752,
+"width": 317,
+"height": 1,
+"props": {
+"fill": "#F6FAFF",
+"opacity": 0.34,
+"cornerRadius": 1
 }
 }
 },
@@ -7029,44 +6669,6 @@
 },
 {
 "command": "node.create",
-"as": "scanready glow teal",
-"params": {
-"type": "ellipse",
-"name": "scanready glow teal",
-"parent": {
-"$ref": "scanready"
-},
-"x": 56,
-"y": 704,
-"width": 148,
-"height": 138,
-"props": {
-"fill": "#27D7C4",
-"opacity": 0.34
-}
-}
-},
-{
-"command": "node.create",
-"as": "scanready glow violet",
-"params": {
-"type": "ellipse",
-"name": "scanready glow violet",
-"parent": {
-"$ref": "scanready"
-},
-"x": 230,
-"y": 704,
-"width": 148,
-"height": 138,
-"props": {
-"fill": "#836BFF",
-"opacity": 0.3
-}
-}
-},
-{
-"command": "node.create",
 "as": "scanready glass nav",
 "params": {
 "type": "rectangle",
@@ -7079,11 +6681,31 @@
 "width": 345,
 "height": 62,
 "props": {
-"fill": "#A6B9D8",
+"fill": "#CBD5E8",
 "cornerRadius": 22,
-"stroke": "#D7E7FF",
-"strokeWeight": 1.2,
-"opacity": 0.38
+"stroke": "#FFFFFF",
+"strokeWeight": 1.1,
+"opacity": 0.14
+}
+}
+},
+{
+"command": "node.create",
+"as": "scanready glass rim",
+"params": {
+"type": "rectangle",
+"name": "scanready glass rim",
+"parent": {
+"$ref": "scanready"
+},
+"x": 38,
+"y": 752,
+"width": 317,
+"height": 1,
+"props": {
+"fill": "#F6FAFF",
+"opacity": 0.34,
+"cornerRadius": 1
 }
 }
 },
@@ -7586,44 +7208,6 @@
 },
 {
 "command": "node.create",
-"as": "scanresult glow teal",
-"params": {
-"type": "ellipse",
-"name": "scanresult glow teal",
-"parent": {
-"$ref": "scanresult"
-},
-"x": 56,
-"y": 704,
-"width": 148,
-"height": 138,
-"props": {
-"fill": "#27D7C4",
-"opacity": 0.34
-}
-}
-},
-{
-"command": "node.create",
-"as": "scanresult glow violet",
-"params": {
-"type": "ellipse",
-"name": "scanresult glow violet",
-"parent": {
-"$ref": "scanresult"
-},
-"x": 230,
-"y": 704,
-"width": 148,
-"height": 138,
-"props": {
-"fill": "#836BFF",
-"opacity": 0.3
-}
-}
-},
-{
-"command": "node.create",
 "as": "scanresult glass nav",
 "params": {
 "type": "rectangle",
@@ -7636,11 +7220,31 @@
 "width": 345,
 "height": 62,
 "props": {
-"fill": "#A6B9D8",
+"fill": "#CBD5E8",
 "cornerRadius": 22,
-"stroke": "#D7E7FF",
-"strokeWeight": 1.2,
-"opacity": 0.38
+"stroke": "#FFFFFF",
+"strokeWeight": 1.1,
+"opacity": 0.14
+}
+}
+},
+{
+"command": "node.create",
+"as": "scanresult glass rim",
+"params": {
+"type": "rectangle",
+"name": "scanresult glass rim",
+"parent": {
+"$ref": "scanresult"
+},
+"x": 38,
+"y": 752,
+"width": 317,
+"height": 1,
+"props": {
+"fill": "#F6FAFF",
+"opacity": 0.34,
+"cornerRadius": 1
 }
 }
 },
@@ -8111,44 +7715,6 @@
 },
 {
 "command": "node.create",
-"as": "delete glow teal",
-"params": {
-"type": "ellipse",
-"name": "delete glow teal",
-"parent": {
-"$ref": "delete"
-},
-"x": 56,
-"y": 704,
-"width": 148,
-"height": 138,
-"props": {
-"fill": "#27D7C4",
-"opacity": 0.34
-}
-}
-},
-{
-"command": "node.create",
-"as": "delete glow violet",
-"params": {
-"type": "ellipse",
-"name": "delete glow violet",
-"parent": {
-"$ref": "delete"
-},
-"x": 230,
-"y": 704,
-"width": 148,
-"height": 138,
-"props": {
-"fill": "#836BFF",
-"opacity": 0.3
-}
-}
-},
-{
-"command": "node.create",
 "as": "delete glass nav",
 "params": {
 "type": "rectangle",
@@ -8161,11 +7727,31 @@
 "width": 345,
 "height": 62,
 "props": {
-"fill": "#A6B9D8",
+"fill": "#CBD5E8",
 "cornerRadius": 22,
-"stroke": "#D7E7FF",
-"strokeWeight": 1.2,
-"opacity": 0.38
+"stroke": "#FFFFFF",
+"strokeWeight": 1.1,
+"opacity": 0.14
+}
+}
+},
+{
+"command": "node.create",
+"as": "delete glass rim",
+"params": {
+"type": "rectangle",
+"name": "delete glass rim",
+"parent": {
+"$ref": "delete"
+},
+"x": 38,
+"y": 752,
+"width": 317,
+"height": 1,
+"props": {
+"fill": "#F6FAFF",
+"opacity": 0.34,
+"cornerRadius": 1
 }
 }
 },
